@@ -7140,6 +7140,28 @@ void SessionImpl::updateTrackerEntryStatuses(lt::torrent_handle torrentHandle)
             QHash<std::string, QHash<lt::tcp::endpoint, QMap<int, int>>> updatedTrackers = m_updatedTrackerStatuses.take(torrentHandle);
             updatedTrackerStatusesLocker.unlock();
 
+            // Enhanced: announce again 120 seconds after each tracker reply,
+            // no matter what interval or minimum interval the tracker asked for
+            bool isReannounceScheduled = false;
+            for (int i = 0; i < static_cast<int>(nativeTrackers.size()); ++i)
+            {
+                const auto updatedTrackersIter = updatedTrackers.constFind(nativeTrackers[i].url);
+                if (updatedTrackersIter == updatedTrackers.cend())
+                    continue;
+
+                // only a tracker reply fills in the update info
+                const bool hasReplied = std::ranges::any_of(*updatedTrackersIter
+                    , [](const QMap<int, int> &updateInfo) { return !updateInfo.isEmpty(); });
+                if (hasReplied)
+                {
+                    torrentHandle.force_reannounce(120, i, lt::torrent_handle::ignore_min_interval);
+                    isReannounceScheduled = true;
+                }
+            }
+            // fetch the trackers again so the tracker list shows the new announce time
+            if (isReannounceScheduled)
+                nativeTrackers = torrentHandle.trackers();
+
             invoke([this, infoHash = torrentHandle.info_hash(), nativeTrackers = std::move(nativeTrackers), updatedTrackers = std::move(updatedTrackers)]
             {
                 TorrentImpl *torrent = m_torrents.value(infoHash);
