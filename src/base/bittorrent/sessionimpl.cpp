@@ -1849,6 +1849,10 @@ void SessionImpl::initializeNativeSession()
     pack.set_int(lt::settings_pack::connections_slack, 50);
     pack.set_bool(lt::settings_pack::smooth_connects, false);
     pack.set_int(lt::settings_pack::connect_seed_every_n_download, 1);
+    // Look for new peers on the DHT every 2 minutes instead of every 15 minutes
+    pack.set_int(lt::settings_pack::dht_announce_interval, 120);
+    // Accept up to 200 addresses from each peer over PEX instead of 50
+    pack.set_int(lt::settings_pack::max_pex_peers, 200);
     // Enhanced: upload more
     // Announce a piece 200 ms before it is expected to finish, so peers can request it from us earlier
     pack.set_int(lt::settings_pack::predictive_piece_announce, 200);
