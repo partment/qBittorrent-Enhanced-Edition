@@ -438,8 +438,6 @@ QBtCommandLineParameters::QBtCommandLineParameters(const QProcessEnvironment &en
     addTorrentParams.savePath = Path(SAVE_PATH_OPTION.value(env));
     addTorrentParams.category = CATEGORY_OPTION.value(env);
     addTorrentParams.seedMode = SEED_MODE_OPTION.value(env);
-    addTorrentParams.sequential = SEQUENTIAL_OPTION.value(env);
-    addTorrentParams.firstLastPiecePriority = FIRST_AND_LAST_OPTION.value(env);
     addTorrentParams.addStopped = STOPPED_OPTION.value(env);
 }
 
