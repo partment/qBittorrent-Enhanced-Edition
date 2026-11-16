@@ -136,11 +136,13 @@ jobs:
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
-          version: "6.10.3"
+          version: "6.11.3"
           arch: ${{ matrix.config.qt_arch }}
           archives: qtbase qtsvg qttools
           modules: qtimageformats
           cache: true
+          # aqtinstall 3.3.0 cannot locate Qt 6.11+ on Windows and the fix is not released yet
+          aqtsource: "git+https://github.com/miurahr/aqtinstall.git@5a49f2b391ae8ee1d3c0dd87f8b33c1d49a4deb7"
 
       # `actions/cache` rejects paths containing `..`, hence `runner.workspace` instead of `env.libtorrent_path`
       - name: Restore libtorrent from cache
