@@ -64,13 +64,19 @@ jobs:
           where.exe ninja
           ninja --version
 
-      # https://learn.microsoft.com/en-us/vcpkg/users/binarycaching#gha
-      - name: Set variables for vcpkg
-        uses: actions/github-script@v9
+      - name: Get runner image version
+        id: runner_image
+        run: |
+          "version=${env:ImageOS}-${env:ImageVersion}" >> $env:GITHUB_OUTPUT
+
+      # vcpkg itself checks that a cached package still matches the port and the compiler.
+      # The image version in the key ensures that packages rebuilt for a new image get saved.
+      - name: Restore vcpkg packages from cache
+        id: vcpkg_cache
+        uses: actions/cache/restore@v5
         with:
-          script: |
-            core.exportVariable('ACTIONS_CACHE_URL', (process.env.ACTIONS_CACHE_URL || ''));
-            core.exportVariable('ACTIONS_RUNTIME_TOKEN', (process.env.ACTIONS_RUNTIME_TOKEN || ''));
+          path: ${{ env.vcpkg_path }}/binary_cache
+          key: ci_windows-vcpkg-${{ matrix.config.arch }}-${{ steps.runner_image.outputs.version }}-${{ hashFiles('.github/workflows/ci_windows.yaml') }}
 
       - name: Install dependencies with vcpkg
         run: |
@@ -95,10 +101,17 @@ jobs:
             --no-dry-run `
             --overlay-triplets="${{ env.vcpkg_path }}/triplets_overlay"
           ${{ env.vcpkg_path }}/vcpkg.exe install `
-            --binarysource="clear;x-gha,readwrite" `
+            --binarysource="clear;files,${{ env.vcpkg_path }}/binary_cache,readwrite" `
             --clean-after-build `
             --overlay-triplets="${{ env.vcpkg_path }}/triplets_overlay" `
             $packages
+
+      - name: Save vcpkg packages to cache
+        if: steps.vcpkg_cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v5
+        with:
+          path: ${{ env.vcpkg_path }}/binary_cache
+          key: ${{ steps.vcpkg_cache.outputs.cache-primary-key }}
 
       - name: Install boost
         run: |
@@ -129,7 +142,19 @@ jobs:
           modules: qtimageformats
           cache: true
 
+      # `actions/cache` rejects paths containing `..`, hence `runner.workspace` instead of `env.libtorrent_path`
+      - name: Restore libtorrent from cache
+        id: libtorrent_cache
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            ${{ runner.workspace }}/libtorrent/install
+            ${{ runner.workspace }}/libtorrent/build/compile_commands.json
+            ${{ runner.workspace }}/libtorrent/build/**/*.pdb
+          key: ci_windows-libtorrent-${{ matrix.libtorrent.version }}-${{ matrix.config.arch }}-${{ hashFiles('.github/workflows/ci_windows.yaml') }}
+
       - name: Install libtorrent
+        if: steps.libtorrent_cache.outputs.cache-hit != 'true'
         run: |
           git clone `
             --branch v${{ matrix.libtorrent.version }} `
@@ -157,6 +182,17 @@ jobs:
             ${{ matrix.libtorrent.libt_build_flags }}
           cmake --build build
           cmake --install build
+
+      # Saved right away so that a failed qBittorrent build does not throw it away
+      - name: Save libtorrent to cache
+        if: steps.libtorrent_cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v5
+        with:
+          path: |
+            ${{ runner.workspace }}/libtorrent/install
+            ${{ runner.workspace }}/libtorrent/build/compile_commands.json
+            ${{ runner.workspace }}/libtorrent/build/**/*.pdb
+          key: ${{ steps.libtorrent_cache.outputs.cache-primary-key }}
 
       - name: Build qBittorrent
         run: |
