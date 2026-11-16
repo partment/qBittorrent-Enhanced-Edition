@@ -138,7 +138,7 @@ jobs:
         with:
           version: "6.11.3"
           arch: ${{ matrix.config.qt_arch }}
-          archives: qtbase qtsvg qttools
+          archives: qtbase qtsvg qttools qttranslations
           modules: qtimageformats
           cache: true
           # aqtinstall 3.3.0 cannot locate Qt 6.11+ on Windows and the fix is not released yet
@@ -253,6 +253,10 @@ jobs:
           copy "${{ env.Qt_ROOT_DIR }}/plugins/styles/qmodernwindowsstyle.dll" upload/qBittorrent/plugins/styles
           mkdir upload/qBittorrent/plugins/tls
           copy "${{ env.Qt_ROOT_DIR }}/plugins/tls/qschannelbackend.dll" upload/qBittorrent/plugins/tls
+          mkdir upload/qBittorrent/translations
+          # Qt translations: qtbase_*.qm, or the legacy qt_*.qm for languages that lack it
+          copy "${{ env.Qt_ROOT_DIR }}/translations/qtbase_*.qm" upload/qBittorrent/translations
+          copy "${{ env.Qt_ROOT_DIR }}/translations/qt_*.qm" upload/qBittorrent/translations -Exclude "qt_help_*"
           # cmake additionals
           mkdir upload/cmake
           copy build/compile_commands.json upload/cmake
