@@ -378,6 +378,9 @@ window.qBittorrent.AddTorrent ??= (() => {
         const form = document.getElementById("uploadForm");
         form.querySelector("button[type=submit]").disabled = true;
         const baseFormData = new FormData(form);
+        // An unticked checkbox is left out of the form and the API would then enable the option
+        baseFormData.set("sequentialDownload", document.getElementById("sequentialDownload").checked);
+        baseFormData.set("firstLastPiecePrio", document.getElementById("firstLastPiecePrio").checked);
 
         // group URLs by engine
         const groupedByEngine = new Map();
