@@ -32,6 +32,7 @@
 #include <QDateTime>
 #include <QHostAddress>
 #include <QLocale>
+#include <QMutexLocker>
 
 #include "base/global.h"
 #include "base/logger.h"
@@ -81,16 +82,20 @@ GeoIPManager *GeoIPManager::instance()
     return m_instance;
 }
 
+void GeoIPManager::setDatabase(GeoIPDatabase *geoIPDatabase)
+{
+    const QMutexLocker locker {&m_databaseMutex};
+    delete m_geoIPDatabase;
+    m_geoIPDatabase = geoIPDatabase;
+}
+
 void GeoIPManager::loadDatabase()
 {
-    delete m_geoIPDatabase;
-    m_geoIPDatabase = nullptr;
-
     const Path filepath = specialFolderLocation(SpecialFolder::Data)
             / Path(GEODB_FOLDER) / Path(GEODB_FILENAME);
 
     QString error;
-    m_geoIPDatabase = GeoIPDatabase::load(filepath, error);
+    setDatabase(GeoIPDatabase::load(filepath, error));
     if (m_geoIPDatabase)
     {
         LogMsg(tr("IP geolocation database loaded. Type: %1. Build time: %2.")
@@ -136,6 +141,7 @@ void GeoIPManager::downloadDatabaseFile()
 
 QString GeoIPManager::lookup(const QHostAddress &hostAddr) const
 {
+    const QMutexLocker locker {&m_databaseMutex};
     if (m_enabled && m_geoIPDatabase)
         return m_geoIPDatabase->lookup(hostAddr);
 
@@ -411,15 +417,17 @@ void GeoIPManager::configure()
     const bool enabled = Preferences::instance()->resolvePeerCountries();
     if (m_enabled != enabled)
     {
+        QMutexLocker locker {&m_databaseMutex};
         m_enabled = enabled;
+        locker.unlock();
+
         if (m_enabled && !m_geoIPDatabase)
         {
             loadDatabase();
         }
         else if (!m_enabled)
         {
-            delete m_geoIPDatabase;
-            m_geoIPDatabase = nullptr;
+            setDatabase(nullptr);
         }
     }
 }
@@ -446,8 +454,7 @@ void GeoIPManager::downloadFinished(const DownloadResult &result)
     {
         if (!m_geoIPDatabase || (geoIPDatabase->buildEpoch() > m_geoIPDatabase->buildEpoch()))
         {
-            delete m_geoIPDatabase;
-            m_geoIPDatabase = geoIPDatabase;
+            setDatabase(geoIPDatabase);
             LogMsg(tr("IP geolocation database loaded. Type: %1. Build time: %2.")
                 .arg(m_geoIPDatabase->type(), m_geoIPDatabase->buildEpoch().toString())
                    , Log::INFO);

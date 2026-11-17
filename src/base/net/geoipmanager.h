@@ -29,6 +29,7 @@
 
 #pragma once
 
+#include <QMutex>
 #include <QObject>
 
 class QHostAddress;
@@ -62,12 +63,18 @@ namespace Net
         GeoIPManager();
         ~GeoIPManager() override;
 
+        void setDatabase(GeoIPDatabase *geoIPDatabase);
         void loadDatabase();
         void manageDatabaseUpdate();
         void downloadDatabaseFile();
 
         bool m_enabled = false;
         GeoIPDatabase *m_geoIPDatabase = nullptr;
+
+        // `lookup()` is also called from the libtorrent network thread by the peer filters.
+        // The mutex guards `m_enabled` and `m_geoIPDatabase` there, and serializes
+        // `GeoIPDatabase::lookup()`, which writes to its country cache.
+        mutable QMutex m_databaseMutex;
 
         static GeoIPManager *m_instance;
     };

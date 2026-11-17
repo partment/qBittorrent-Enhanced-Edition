@@ -917,6 +917,9 @@ int Application::exec()
     Net::ProxyConfigurationManager::initInstance();
     Net::DownloadManager::initInstance();
 
+    // Created before the session, whose peer filters look up countries as soon as torrents connect to peers
+    Net::GeoIPManager::initInstance();
+
     BitTorrent::Session::initInstance();
 
 #ifndef DISABLE_GUI
@@ -970,7 +973,6 @@ int Application::exec()
         PluginsEngine::initInstance();
 #endif
 
-        Net::GeoIPManager::initInstance();
         Net::ReverseResolution::initInstance();
         TorrentFilesWatcher::initInstance();
 
