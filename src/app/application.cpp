@@ -154,7 +154,7 @@ namespace
         {
         }
 
-        bool nativeEventFilter(const QByteArray &eventType, void *message, [[maybe_unused]] qintptr *result) override
+        bool nativeEventFilter(const QByteArray &eventType, void *message, qintptr *result) override
         {
             if (eventType == "windows_generic_MSG")
             {
@@ -167,6 +167,17 @@ namespace
                     {
                         m_uiThemeManager->updateSystemColorMode();
                     }
+                }
+                else if (msg->message == WM_GETOBJECT)
+                {
+                    // Qt turns its accessibility support on for good once it answers this message.
+                    // Its item view accessibility has known use-after-free crashes when models change often:
+                    // https://github.com/qbittorrent/qBittorrent/issues/22657
+                    // https://github.com/qbittorrent/qBittorrent/issues/22732
+                    // Some input methods send this message just to inspect the focused control.
+                    // Let Windows answer instead, so Qt accessibility never starts.
+                    *result = ::DefWindowProcW(msg->hwnd, msg->message, msg->wParam, msg->lParam);
+                    return true;
                 }
             }
 
