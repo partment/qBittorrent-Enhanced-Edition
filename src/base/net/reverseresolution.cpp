@@ -34,6 +34,9 @@
 #include "base/utils/hashvalue.h"
 
 const int CACHE_SIZE = 2048;
+// Qt runs at most 20 lookups in parallel. With slow DNS servers, new peers arrive faster than lookups finish,
+// and the queue grows without bound. Skip new lookups past this limit; skipped IPs are retried on the next refresh.
+const std::size_t MAX_PENDING_LOOKUPS = 100;
 
 using namespace Net;
 
@@ -84,6 +87,9 @@ QString ReverseResolution::resolve(const QHostAddress &ip)
 
     // in-flight requests
     if (const auto &byAddress = m_lookups.get<ByAddress>(); byAddress.find(ip) != byAddress.end())
+        return {};
+
+    if (m_lookups.size() >= MAX_PENDING_LOOKUPS)
         return {};
 
     // do reverse lookup: IP -> hostname
