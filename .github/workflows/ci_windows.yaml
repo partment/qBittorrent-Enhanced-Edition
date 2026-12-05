@@ -20,6 +20,8 @@ jobs:
       matrix:
         libtorrent:
           - version: "2.1.3"
+            repository: "partment/libtorrent"
+            branch: "per-disk-io-v2.1.3"
             boost_major_version: "1"
             boost_minor_version: "92"
             boost_patch_version: "0"
@@ -42,6 +44,7 @@ jobs:
     env:
       boost_path: "${{ github.workspace }}/../boost"
       libtorrent_path: "${{ github.workspace }}/../libtorrent"
+      libtorrent_url: "https://github.com/${{ matrix.libtorrent.repository || 'arvidn/libtorrent' }}.git"
       vcpkg_path: "c:/vcpkg"
 
     steps:
@@ -144,6 +147,17 @@ jobs:
           # aqtinstall 3.3.0 cannot locate Qt 6.11+ on Windows and the fix is not released yet
           aqtsource: "git+https://github.com/miurahr/aqtinstall.git@5a49f2b391ae8ee1d3c0dd87f8b33c1d49a4deb7"
 
+      - name: Resolve libtorrent branch
+        if: matrix.libtorrent.branch
+        id: libtorrent_branch
+        run: |
+          $branch = "${{ matrix.libtorrent.branch }}"
+          $match = git ls-remote --exit-code "$env:libtorrent_url" "refs/heads/$branch"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $commit = ($match -split "`t", 2)[0]
+          Write-Host "libtorrent $branch resolved to $commit"
+          "commit=$commit" >> $env:GITHUB_OUTPUT
+
       # `actions/cache` rejects paths containing `..`, hence `runner.workspace` instead of `env.libtorrent_path`
       - name: Restore libtorrent from cache
         id: libtorrent_cache
@@ -153,17 +167,20 @@ jobs:
             ${{ runner.workspace }}/libtorrent/install
             ${{ runner.workspace }}/libtorrent/build/compile_commands.json
             ${{ runner.workspace }}/libtorrent/build/**/*.pdb
-          key: ci_windows-libtorrent-${{ matrix.libtorrent.version }}-${{ matrix.config.arch }}-${{ hashFiles('.github/workflows/ci_windows.yaml') }}
+          key: ci_windows-libtorrent-${{ matrix.libtorrent.version }}-${{ matrix.config.arch }}-${{ hashFiles('.github/workflows/ci_windows.yaml') }}${{ steps.libtorrent_branch.outputs.commit && format('-{0}', steps.libtorrent_branch.outputs.commit) || '' }}
 
       - name: Install libtorrent
         if: steps.libtorrent_cache.outputs.cache-hit != 'true'
         run: |
+          $commit = "${{ steps.libtorrent_branch.outputs.commit }}"
+          $ref = if ($commit) { "--revision=$commit" } else { "--branch=v${{ matrix.libtorrent.version }}" }
           git clone `
-            --branch v${{ matrix.libtorrent.version }} `
+            $ref `
             --depth 1 `
             --recurse-submodules `
-            https://github.com/arvidn/libtorrent.git `
-            ${{ env.libtorrent_path }}
+            "$env:libtorrent_url" `
+            "$env:libtorrent_path"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           cd ${{ env.libtorrent_path }}
           $env:CFLAGS+=" /guard:cf"
           $env:CXXFLAGS+=" /guard:cf"
