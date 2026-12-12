@@ -11003,7 +11003,302 @@ Klikk «Søk etter programtillegg …»-knappen nederst til høyre i vinduet for
     </message>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="64"/>
+        <source>Disk %1</source>
+        <translation>Disk %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="72"/>
+        <source>%1 (remote)</source>
+        <translation>%1 (ekstern)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="80"/>
+        <source>Reads %1</source>
+        <translation>Lesing %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="82"/>
+        <source>Writes %1</source>
+        <translation>Skriving %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="84"/>
+        <source>Hash checks %1</source>
+        <translation>Hashkontroll %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="86"/>
+        <source>Other %1</source>
+        <translation>Annet %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="87"/>
+        <source>None</source>
+        <translation>Ingen</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="92"/>
+        <source>Read</source>
+        <translation>Lesing</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="93"/>
+        <source>Write</source>
+        <translation>Skriving</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="94"/>
+        <source>Writeback</source>
+        <translation>Tilbakeskriving</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="95"/>
+        <source>Hash check</source>
+        <translation>Hashkontroll</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="96"/>
+        <source>Other</source>
+        <translation>Annet</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="101"/>
+        <source>Write limit reached</source>
+        <translation>Skrivegrense nådd</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="102"/>
+        <source>Reading and writing</source>
+        <translation>Leser og skriver</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="103"/>
+        <source>Writing</source>
+        <translation>Skriver</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="104"/>
+        <source>Reading</source>
+        <translation>Leser</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="105"/>
+        <source>Hashing</source>
+        <translation>Beregner hash</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="106"/>
+        <source>Busy</source>
+        <translation>Opptatt</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="107"/>
+        <source>Waiting</source>
+        <translation>Venter</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="108"/>
+        <location filename="../gui/diskiostatswidget.ui" line="70"/>
+        <source>Pending writes</source>
+        <translation>Ventende skrivinger</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="109"/>
+        <source>Idle</source>
+        <translation>Inaktiv</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="126"/>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Aktive oppgaver og eventuell grense per disk. Samlede lesinger bruker bare én plass.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="127"/>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Ventetiden til den eldste oppgaven i køen.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="128"/>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Mottatte data som ennå ikke er skrevet, inkludert blokker i hurtigbufferen.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="136"/>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Disk-I/O · %1 · Enheter: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="139"/>
+        <source> (configured %1)</source>
+        <translation> (satt til %1)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="141"/>
+        <source>Shared</source>
+        <translation>Delte</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="144"/>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (global grense nådd)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="209"/>
+        <location filename="../gui/diskiostatswidget.ui" line="94"/>
+        <source>Job details</source>
+        <translation>Oppgavedetaljer</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="210"/>
+        <source>No active disks</source>
+        <translation>Ingen aktive disker</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="217"/>
+        <source>Job details · %1</source>
+        <translation>Oppgavedetaljer · %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="218"/>
+        <source>Running: %1</source>
+        <translation>Kjører: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="219"/>
+        <source>Queued: %1</source>
+        <translation>I kø: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="222"/>
+        <source>Longest running: %1</source>
+        <translation>Oppgaven som har kjørt lengst: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="225"/>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Samtidige oppgaver: maks %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="227"/>
+        <source>Shared I/O threads</source>
+        <translation>Delte I/O-tråder</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="229"/>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Samtidige lesinger for hashkontroll: maks %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="231"/>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Ventende skrivinger på denne disken begrenser nedlastingene.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="8"/>
+        <source>Disk I/O</source>
+        <translation>Disk-I/O</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="12"/>
+        <source>I/O threads:</source>
+        <translation>I/O-tråder:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="20"/>
+        <source>Hashing threads:</source>
+        <translation>Tråder for hashberegning:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="28"/>
+        <source>Queued I/O jobs:</source>
+        <translation>I/O-oppgaver i kø:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="36"/>
+        <source>Total pending writes:</source>
+        <translation>Totalt ventende skrivinger:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="47"/>
+        <source>Disk queues</source>
+        <translation>Diskkøer</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="58"/>
+        <source>Disk</source>
+        <translation>Disk</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="61"/>
+        <source>Running</source>
+        <translation>Kjører</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="64"/>
+        <source>Queued</source>
+        <translation>I kø</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="67"/>
+        <source>Longest wait</source>
+        <translation>Lengste ventetid</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="73"/>
+        <source>Read speed</source>
+        <translation>Lesehastighet</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="76"/>
+        <source>Write speed</source>
+        <translation>Skrivehastighet</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="79"/>
+        <source>Status</source>
+        <translation>Status</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="85"/>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Hastighetene er gjennomsnitt for de siste 5 sekundene. Oppgaver som bruker flere disker, vises på hver disk og telles bare én gang i totalen.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="125"/>
+        <source>Peers and latency</source>
+        <translation>Likemenn og forsinkelse</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="129"/>
+        <source>Peers waiting for writes:</source>
+        <translation>Likemenn som venter på skriving:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="137"/>
+        <source>Peers waiting for reads:</source>
+        <translation>Likemenn som venter på lesing:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="145"/>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Gj.sn. ventetid (siste 5 sekunder):</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="153"/>
+        <source>Peer request latency:</source>
+        <translation>Forsinkelse for forespørsler fra likemenn:</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="85"/>
+        <source>Overview</source>
+        <translation>Oversikt</translation>
+    </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="14"/>
         <source>Statistics</source>
@@ -11032,22 +11327,22 @@ Klikk «Søk etter programtillegg …»-knappen nederst til høyre i vinduet for
     <message>
         <location filename="../gui/statsdialog.ui" line="230"/>
         <source>The time it takes from receiving a request from a peer until we&apos;re sending the response back on the socket</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiden fra en forespørsel mottas fra en likemann til svaret sendes via sokkelen</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="233"/>
         <source>Request latency:</source>
-        <translation type="unfinished"></translation>
+        <translation>Forsinkelse for forespørsler:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="250"/>
         <source>Tracker statistics</source>
-        <translation type="unfinished"></translation>
+        <translation>Sporerstatistikk</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="256"/>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished"></translation>
+        <translation>Meldinger til sporere i kø:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="100"/>
@@ -11111,7 +11406,7 @@ Klikk «Søk etter programtillegg …»-knappen nederst til høyre i vinduet for
     <message>
         <location filename="../gui/statsdialog.cpp" line="111"/>
         <source>%1 μs</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 μs</translation>
     </message>
 </context>
 <context>

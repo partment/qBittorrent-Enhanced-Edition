@@ -10988,7 +10988,302 @@ Norėdami juos įdiegti, spustelėkite lango apatinėje dešinėje mygtuką &quo
     </message>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="64"/>
+        <source>Disk %1</source>
+        <translation>Diskas %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="72"/>
+        <source>%1 (remote)</source>
+        <translation>%1 (nuotolinis)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="80"/>
+        <source>Reads %1</source>
+        <translation>Skaitymas %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="82"/>
+        <source>Writes %1</source>
+        <translation>Rašymas %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="84"/>
+        <source>Hash checks %1</source>
+        <translation>Maišos tikrinimas %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="86"/>
+        <source>Other %1</source>
+        <translation>Kita %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="87"/>
+        <source>None</source>
+        <translation>Nėra</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="92"/>
+        <source>Read</source>
+        <translation>Skaitymas</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="93"/>
+        <source>Write</source>
+        <translation>Rašymas</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="94"/>
+        <source>Writeback</source>
+        <translation>Rašymas iš podėlio</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="95"/>
+        <source>Hash check</source>
+        <translation>Maišos tikrinimas</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="96"/>
+        <source>Other</source>
+        <translation>Kita</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="101"/>
+        <source>Write limit reached</source>
+        <translation>Pasiekta rašymo riba</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="102"/>
+        <source>Reading and writing</source>
+        <translation>Skaitoma ir rašoma</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="103"/>
+        <source>Writing</source>
+        <translation>Rašoma</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="104"/>
+        <source>Reading</source>
+        <translation>Skaitoma</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="105"/>
+        <source>Hashing</source>
+        <translation>Skaičiuojama maiša</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="106"/>
+        <source>Busy</source>
+        <translation>Užimtas</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="107"/>
+        <source>Waiting</source>
+        <translation>Laukiama</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="108"/>
+        <location filename="../gui/diskiostatswidget.ui" line="70"/>
+        <source>Pending writes</source>
+        <translation>Laukia rašymo</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="109"/>
+        <source>Idle</source>
+        <translation>Neaktyvus</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="126"/>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Vykdomos užduotys ir disko riba, jei nustatyta. Sugrupuotos skaitymo užklausos užima vieną vietą.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="127"/>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Ilgiausiai eilėje laukiančios užduoties laukimo laikas.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="128"/>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Gauti, bet dar neįrašyti duomenys, įskaitant blokus podėlyje.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="136"/>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Disko įvestis ir išvestis · %1 · Įrenginiai: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="139"/>
+        <source> (configured %1)</source>
+        <translation> (nustatyta %1)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="141"/>
+        <source>Shared</source>
+        <translation>Bendros</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="144"/>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (pasiekta bendra riba)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="209"/>
+        <location filename="../gui/diskiostatswidget.ui" line="94"/>
+        <source>Job details</source>
+        <translation>Užduočių informacija</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="210"/>
+        <source>No active disks</source>
+        <translation>Nėra aktyvių diskų</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="217"/>
+        <source>Job details · %1</source>
+        <translation>Užduočių informacija · %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="218"/>
+        <source>Running: %1</source>
+        <translation>Vykdoma: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="219"/>
+        <source>Queued: %1</source>
+        <translation>Eilėje: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="222"/>
+        <source>Longest running: %1</source>
+        <translation>Ilgiausiai vykdoma užduotis: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="225"/>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Vienu metu vykdomų užduočių: iki %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="227"/>
+        <source>Shared I/O threads</source>
+        <translation>Bendros įvesties ir išvesties gijos</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="229"/>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Vienalaikių skaitymų maišai tikrinti: iki %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="231"/>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Šiame diske rašymo laukiantys duomenys riboja atsisiuntimą.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="8"/>
+        <source>Disk I/O</source>
+        <translation>Disko įvestis ir išvestis</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="12"/>
+        <source>I/O threads:</source>
+        <translation>Įvesties ir išvesties gijos:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="20"/>
+        <source>Hashing threads:</source>
+        <translation>Maišos skaičiavimo gijos:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="28"/>
+        <source>Queued I/O jobs:</source>
+        <translation>Įvesties ir išvesties užduotys eilėje:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="36"/>
+        <source>Total pending writes:</source>
+        <translation>Iš viso laukia rašymo:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="47"/>
+        <source>Disk queues</source>
+        <translation>Diskų eilės</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="58"/>
+        <source>Disk</source>
+        <translation>Diskas</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="61"/>
+        <source>Running</source>
+        <translation>Vykdoma</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="64"/>
+        <source>Queued</source>
+        <translation>Eilėje</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="67"/>
+        <source>Longest wait</source>
+        <translation>Ilgiausias laukimas</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="73"/>
+        <source>Read speed</source>
+        <translation>Skaitymo sparta</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="76"/>
+        <source>Write speed</source>
+        <translation>Rašymo sparta</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="79"/>
+        <source>Status</source>
+        <translation>Būsena</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="85"/>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Rodoma vidutinė pastarųjų 5 sekundžių sparta. Keliuose diskuose vykdomos užduotys rodomos prie kiekvieno disko, bet į bendrą skaičių įtraukiamos tik kartą.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="125"/>
+        <source>Peers and latency</source>
+        <translation>Lygiarangiai ir delsa</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="129"/>
+        <source>Peers waiting for writes:</source>
+        <translation>Rašymo laukiantys lygiarangiai:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="137"/>
+        <source>Peers waiting for reads:</source>
+        <translation>Skaitymo laukiantys lygiarangiai:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="145"/>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Vidutinis laukimas (pastarosios 5 s):</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="153"/>
+        <source>Peer request latency:</source>
+        <translation>Lygiarangių užklausų delsa:</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="85"/>
+        <source>Overview</source>
+        <translation>Apžvalga</translation>
+    </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="14"/>
         <source>Statistics</source>
@@ -11017,22 +11312,22 @@ Norėdami juos įdiegti, spustelėkite lango apatinėje dešinėje mygtuką &quo
     <message>
         <location filename="../gui/statsdialog.ui" line="230"/>
         <source>The time it takes from receiving a request from a peer until we&apos;re sending the response back on the socket</source>
-        <translation type="unfinished"></translation>
+        <translation>Laikas nuo lygiarangio užklausos gavimo iki atsakymo išsiuntimo per lizdą</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="233"/>
         <source>Request latency:</source>
-        <translation type="unfinished"></translation>
+        <translation>Užklausos delsa:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="250"/>
         <source>Tracker statistics</source>
-        <translation type="unfinished"></translation>
+        <translation>Seklių statistika</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="256"/>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished"></translation>
+        <translation>Eilėje esantys pranešimai sekliams:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="100"/>
@@ -11096,7 +11391,7 @@ Norėdami juos įdiegti, spustelėkite lango apatinėje dešinėje mygtuką &quo
     <message>
         <location filename="../gui/statsdialog.cpp" line="111"/>
         <source>%1 μs</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 μs</translation>
     </message>
 </context>
 <context>

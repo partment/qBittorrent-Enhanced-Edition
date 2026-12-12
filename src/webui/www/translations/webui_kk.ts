@@ -2963,7 +2963,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Диск %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (қашықтағы)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Оқу %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Жазу %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Хэшті тексеру %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Басқа %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Жоқ</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Оқу</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Жазу</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Кэштен жазу</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Хэшті тексеру</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Басқа</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Жазу шегіне жетті</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Оқу және жазу</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Жазылуда</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Оқылуда</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Хэш есептелуде</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Бос емес</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Күтуде</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Жазуды күтуде</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Бос</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Орындалып жатқан тапсырмалар және орнатылған болса, әр дискінің шегі. Топтастырылған оқу сұраулары бір орын алады.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Кезекте ең ұзақ тұрған тапсырманың күту уақыты.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Кэштегі блоктарды қоса алғанда, қабылданған, бірақ әлі жазылмаған деректер.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Дискінің енгізу/шығаруы · %1 · Құрылғылар: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (орнатылғаны %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Ортақ</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (жалпы шекке жетті)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Тапсырма мәліметтері</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Белсенді дискілер жоқ</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Тапсырма мәліметтері · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Орындалуда: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Кезекте: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Ең ұзақ орындалып жатқан тапсырма: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Бір мезгілдегі тапсырмалар саны: ең көбі %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Ортақ енгізу/шығару ағындары</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Хэш үшін бір мезгілде оқу саны: ең көбі %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Осы дискіге жазылуын күткен деректер жүктеп алуды шектеп тұр.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Енгізу/шығару ағындары:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Хэш есептеу ағындары:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Кезектегі енгізу/шығару тапсырмалары:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Жазуды күтудегі жалпы көлем:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Диск кезектері</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Диск</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Орындалуда</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Кезекте</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Ең ұзақ күту</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Оқу жылдамдығы</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Жазу жылдамдығы</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Күйі</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Соңғы 5 секундтағы орташа жылдамдық көрсетіледі. Бірнеше дискіге қатысты тапсырмалар әр дискіде көрсетіліп, жалпы санда бір рет қана есептеледі.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Пирлер мен кідіріс</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Жазуды күткен пирлер:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Оқуды күткен пирлер:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Орташа күту (соңғы 5 с):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Пир сұрауларының кідірісі:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Диск статистикасы қолжетімсіз.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Шолу</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Cтатистика</translation>
@@ -2978,71 +3213,71 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation type="unfinished" />
+        <translation>Кэштен сәтті оқылғандар:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
-        <translation type="unfinished" />
+        <translation>Кезектегі орташа күту уақыты:</translation>
     </message>
     <message>
         <source>Connected peers:</source>
-        <translation type="unfinished" />
+        <translation>Қосылған пирлер:</translation>
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation type="unfinished" />
+        <translation>Жалпы бөлісу қатынасы:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation type="unfinished" />
+        <translation>Барлық уақытта жүктеп алынды:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation type="unfinished" />
+        <translation>Сеанста ысырап болған деректер:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation type="unfinished" />
+        <translation>Барлық уақытта таратылды:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
-        <translation type="unfinished" />
+        <translation>Буферлердің жалпы өлшемі:</translation>
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation type="unfinished" />
+        <translation>Өнімділік статистикасы</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
-        <translation type="unfinished" />
+        <translation>Кезектегі енгізу/шығару тапсырмалары:</translation>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation type="unfinished" />
+        <translation>Жазу кэшінің шамадан тыс жүктелуі:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation type="unfinished" />
+        <translation>Оқу кэшінің шамадан тыс жүктелуі:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
-        <translation type="unfinished" />
+        <translation>Кезектің жалпы өлшемі:</translation>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Трекер статистикасы</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Кезектегі трекер хабарландырулары:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Сұраудың кідірісі:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Пирден сұрау алынғаннан бастап сокет арқылы жауап жіберілгенге дейінгі уақыт</translation>
     </message>
 </context>
 <context>

@@ -2967,7 +2967,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Диск %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (удаљени)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Читање %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Упис %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Провера хеша %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Остало %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Нема</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Читање</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Упис</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Упис из кеша</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Провера хеша</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Остало</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Достигнуто ограничење уписа</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Читање и упис</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Упис</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Читање</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Израчунавање хеша</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Заузет</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Чека</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Чека на упис</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Неактиван</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Активни послови и ограничење по диску, ако постоји. Груписана читања заузимају једно место.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Време чекања најстаријег посла у реду.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Примљени подаци који још нису уписани, укључујући блокове у кешу.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Улаз/излаз диска · %1 · Уређаји: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (подешено %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Заједничке</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (достигнуто опште ограничење)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Детаљи послова</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Нема активних дискова</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Детаљи послова · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>У току: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>У реду: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Посао који најдуже траје: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Истовремени послови: највише %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Заједничке улазно-излазне нити</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Истовремена читања за проверу хеша: највише %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Подаци који чекају упис на овај диск ограничавају преузимање.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Улазно-излазне нити:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Нити за израчунавање хеша:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Улазно-излазни послови у реду:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Укупно чека на упис:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Редови по дисковима</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Диск</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>У току</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>У реду</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Најдуже чекање</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Брзина читања</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Брзина уписа</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Стање</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Приказане су просечне брзине у последњих 5 секунди. Послови на више дискова приказују се на сваком диску, а у збиру се рачунају само једном.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Парњаци и кашњење</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Парњаци који чекају упис:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Парњаци који чекају читање:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Просечно чекање (последњих 5 с):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Кашњење захтева парњака:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Статистика дискова није доступна.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Преглед</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Статистика</translation>
@@ -3034,19 +3269,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Статистика пратилаца</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Најаве пратиоцима у реду:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Кашњење захтева:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Време од пријема захтева парњака до слања одговора преко сокета</translation>
     </message>
 </context>
 <context>

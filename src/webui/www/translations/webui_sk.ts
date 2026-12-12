@@ -2968,7 +2968,242 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disk %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (vzdialený)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Čítanie %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Zápis %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Kontrola hašu %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Ostatné %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Žiadne</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Čítanie</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Zápis</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Zápis z vyrovnávacej pamäte</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Kontrola hašu</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Ostatné</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Dosiahnutý limit zápisu</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Čítanie a zápis</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Zápis</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Čítanie</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Výpočet hašu</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Zaneprázdnený</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Čaká</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Čaká na zápis</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Nečinný</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Spustené úlohy a prípadný limit pre disk. Zlúčené čítania zaberajú jedno miesto.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Čas čakania najstaršej úlohy vo fronte.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Prijaté, ešte nezapísané údaje vrátane blokov vo vyrovnávacej pamäti.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Diskové I/O · %1 · Zariadenia: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (nastavené %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Zdieľané</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (dosiahnutý celkový limit)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Podrobnosti úloh</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Žiadne aktívne disky</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Podrobnosti úloh · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Spustené: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Vo fronte: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Najdlhšie spustená úloha: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Súbežné úlohy: najviac %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Zdieľané I/O vlákna</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Súbežné čítania na kontrolu hašu: najviac %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Čakajúce zápisy na tento disk obmedzujú sťahovanie.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>I/O vlákna:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Vlákna na výpočet hašu:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>I/O úlohy vo fronte:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Celkovo čaká na zápis:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Fronty diskov</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disk</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Spustené</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Vo fronte</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Najdlhšie čakanie</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Rýchlosť čítania</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Rýchlosť zápisu</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Stav</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Rýchlosti sú priemery za posledných 5 sekúnd. Úlohy na viacerých diskoch sa zobrazia pri každom z nich a do súčtu sa započítajú iba raz.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Partneri a latencia</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Partneri čakajúci na zápis:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Partneri čakajúci na čítanie:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Priemerné čakanie (posledných 5 s):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Latencia požiadaviek partnerov:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Štatistiky diskov nie sú dostupné.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Prehľad</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Štatistika</translation>
@@ -3039,15 +3274,15 @@ Použite ';' pre oddelenie viacerých položiek. Môžete použiť masku '*'.</t
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Oznámenia trackerom vo fronte:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Latencia požiadavky:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Čas od prijatia požiadavky od partnera po odoslanie odpovede cez soket</translation>
     </message>
 </context>
 <context>

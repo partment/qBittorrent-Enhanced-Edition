@@ -2968,7 +2968,242 @@ Gebruik ';' om meerdere items te splitsen. Jokerteken '*' kan gebruikt worden.</
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Schijf %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (extern)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Lezen %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Schrijven %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Hashcontrole %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Overige %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Geen</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Lezen</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Schrijven</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Terugschrijven</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Hashcontrole</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Overige</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Schrijflimiet bereikt</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Lezen en schrijven</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Schrijven</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Lezen</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Hashes berekenen</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Bezet</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Wachten</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Te schrijven</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Inactief</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Actieve taken en de eventuele limiet per schijf. Gebundelde leesopdrachten gebruiken samen één plek.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Wachttijd van de oudste taak in de wachtrij.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Ontvangen gegevens die nog niet zijn geschreven, inclusief blokken in de cache.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Schijf-I/O · %1 · Apparaten: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (ingesteld: %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Gedeeld</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (algemene limiet bereikt)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Taakdetails</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Geen actieve schijven</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Taakdetails · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Actief: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>In wachtrij: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Langst actieve taak: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Gelijktijdige taken: maximaal %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Gedeelde I/O-threads</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Gelijktijdige leesopdrachten voor hashes: maximaal %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Gegevens die nog naar deze schijf moeten worden geschreven, beperken de downloads.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>I/O-threads:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Hashthreads:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>I/O-taken in de wachtrij:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Totaal te schrijven:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Wachtrijen per schijf</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Schijf</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Actief</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>In wachtrij</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Langste wachttijd</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Leessnelheid</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Schrijfsnelheid</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Status</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>De snelheden zijn gemiddelden van de laatste 5 seconden. Taken op meerdere schijven staan bij elke betrokken schijf en tellen in het totaal één keer mee.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Peers en vertraging</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Peers die wachten op schrijven:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Peers die wachten op lezen:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Gemiddelde wachttijd (laatste 5 seconden):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Vertraging van peerverzoeken:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Schijfstatistieken zijn niet beschikbaar.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Overzicht</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistieken</translation>

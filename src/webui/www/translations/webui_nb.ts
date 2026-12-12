@@ -2967,7 +2967,242 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disk %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (ekstern)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Lesing %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Skriving %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Hashkontroll %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Annet %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Ingen</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Lesing</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Skriving</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Tilbakeskriving</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Hashkontroll</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Annet</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Skrivegrense nådd</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Leser og skriver</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Skriver</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Leser</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Beregner hash</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Opptatt</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Venter</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Ventende skrivinger</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Inaktiv</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Aktive oppgaver og eventuell grense per disk. Samlede lesinger bruker bare én plass.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Ventetiden til den eldste oppgaven i køen.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Mottatte data som ennå ikke er skrevet, inkludert blokker i hurtigbufferen.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Disk-I/O · %1 · Enheter: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (satt til %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Delte</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (global grense nådd)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Oppgavedetaljer</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Ingen aktive disker</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Oppgavedetaljer · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Kjører: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>I kø: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Oppgaven som har kjørt lengst: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Samtidige oppgaver: maks %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Delte I/O-tråder</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Samtidige lesinger for hashkontroll: maks %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Ventende skrivinger på denne disken begrenser nedlastingene.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>I/O-tråder:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Tråder for hashberegning:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>I/O-oppgaver i kø:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Totalt ventende skrivinger:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Diskkøer</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disk</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Kjører</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>I kø</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Lengste ventetid</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Lesehastighet</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Skrivehastighet</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Status</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Hastighetene er gjennomsnitt for de siste 5 sekundene. Oppgaver som bruker flere disker, vises på hver disk og telles bare én gang i totalen.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Likemenn og forsinkelse</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Likemenn som venter på skriving:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Likemenn som venter på lesing:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Gj.sn. ventetid (siste 5 sekunder):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Forsinkelse for forespørsler fra likemenn:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Diskstatistikk er ikke tilgjengelig.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Oversikt</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistikk</translation>
@@ -3014,7 +3249,7 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Ytelesesstatistikk</translation>
+        <translation>Ytelsesstatistikk</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3034,19 +3269,19 @@ Bruk ";" for å splitte flerfoldige oppføringer. Jokertegnet "*" kan brukes.</t
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Sporerstatistikk</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Meldinger til sporere i kø:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Forsinkelse for forespørsler:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Tiden fra en forespørsel mottas fra en likemann til svaret sendes via sokkelen</translation>
     </message>
 </context>
 <context>

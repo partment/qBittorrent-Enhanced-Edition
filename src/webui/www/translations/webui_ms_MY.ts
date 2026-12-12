@@ -2967,7 +2967,242 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Cakera %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (jauh)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Baca %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Tulis %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Semakan cincangan %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Lain-lain %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Tiada</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Baca</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Tulis</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Tulis balik</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Semakan cincangan</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Lain-lain</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Had penulisan dicapai</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Membaca dan menulis</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Menulis</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Membaca</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Mengira cincangan</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Sibuk</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Menunggu</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Penulisan tertunda</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Melahu</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Tugas yang sedang dijalankan dan had setiap cakera, jika ada. Bacaan berkumpulan menggunakan satu slot.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Tempoh menunggu bagi tugas yang paling lama dalam baris gilir.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Data yang diterima tetapi belum ditulis, termasuk blok dalam cache.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>I/O cakera · %1 · Peranti: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (ditetapkan %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Dikongsi</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (had sejagat dicapai)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Butiran tugas</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Tiada cakera aktif</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Butiran tugas · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Berjalan: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Dalam giliran: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Tugas paling lama berjalan: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Tugas serentak: maksimum %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Jaluran I/O dikongsi</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Bacaan serentak untuk cincangan: maksimum %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Penulisan tertunda pada cakera ini mengehadkan muat turun.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Jaluran I/O:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Jaluran cincangan:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Tugas I/O dalam baris gilir:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Jumlah penulisan tertunda:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Baris gilir cakera</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Cakera</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Berjalan</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Dalam giliran</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Menunggu paling lama</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Kelajuan baca</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Kelajuan tulis</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Status</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Kelajuan ialah purata bagi 5 saat terakhir. Tugas yang melibatkan beberapa cakera dipaparkan pada setiap cakera dan dikira sekali sahaja dalam jumlah keseluruhan.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Rakan dan kependaman</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Rakan menunggu penulisan:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Rakan menunggu pembacaan:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Purata masa menunggu (5 saat terakhir):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Kependaman permintaan rakan:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Statistik cakera tidak tersedia.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Gambaran keseluruhan</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistik</translation>
@@ -3034,19 +3269,19 @@ Guna ';' untuk asingkan masukan berbilang. Boleh guna kad liar '*'.</translation
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Statistik penjejak</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Pengumuman penjejak dalam baris gilir:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Kependaman permintaan:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Masa dari penerimaan permintaan rakan sehingga jawapan dihantar melalui soket</translation>
     </message>
 </context>
 <context>

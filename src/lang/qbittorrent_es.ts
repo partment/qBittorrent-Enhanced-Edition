@@ -11008,7 +11008,302 @@ Presione el boton &quot;Plugins de búsqueda...&quot; ubicado abajo a la derecha
     </message>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="64"/>
+        <source>Disk %1</source>
+        <translation>Disco %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="72"/>
+        <source>%1 (remote)</source>
+        <translation>%1 (remoto)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="80"/>
+        <source>Reads %1</source>
+        <translation>Lectura %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="82"/>
+        <source>Writes %1</source>
+        <translation>Escritura %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="84"/>
+        <source>Hash checks %1</source>
+        <translation>Verificación de hash %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="86"/>
+        <source>Other %1</source>
+        <translation>Otras %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="87"/>
+        <source>None</source>
+        <translation>Ninguna</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="92"/>
+        <source>Read</source>
+        <translation>Lectura</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="93"/>
+        <source>Write</source>
+        <translation>Escritura</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="94"/>
+        <source>Writeback</source>
+        <translation>Escritura diferida</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="95"/>
+        <source>Hash check</source>
+        <translation>Verificación de hash</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="96"/>
+        <source>Other</source>
+        <translation>Otras</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="101"/>
+        <source>Write limit reached</source>
+        <translation>Límite de escritura alcanzado</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="102"/>
+        <source>Reading and writing</source>
+        <translation>Leyendo y escribiendo</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="103"/>
+        <source>Writing</source>
+        <translation>Escribiendo</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="104"/>
+        <source>Reading</source>
+        <translation>Leyendo</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="105"/>
+        <source>Hashing</source>
+        <translation>Calculando hash</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="106"/>
+        <source>Busy</source>
+        <translation>Ocupado</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="107"/>
+        <source>Waiting</source>
+        <translation>En espera</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="108"/>
+        <location filename="../gui/diskiostatswidget.ui" line="70"/>
+        <source>Pending writes</source>
+        <translation>Escrituras pendientes</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="109"/>
+        <source>Idle</source>
+        <translation>Inactivo</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="126"/>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Tareas en curso y límite por disco, si lo hay. Las lecturas agrupadas ocupan una sola plaza.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="127"/>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Tiempo que lleva esperando la tarea más antigua de la cola.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="128"/>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Datos recibidos aún sin escribir, incluidos los bloques en caché.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="136"/>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>E/S de disco · %1 · Dispositivos: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="139"/>
+        <source> (configured %1)</source>
+        <translation> (valor configurado: %1)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="141"/>
+        <source>Shared</source>
+        <translation>Compartidos</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="144"/>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (límite global alcanzado)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="209"/>
+        <location filename="../gui/diskiostatswidget.ui" line="94"/>
+        <source>Job details</source>
+        <translation>Detalles de la tarea</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="210"/>
+        <source>No active disks</source>
+        <translation>No hay discos activos</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="217"/>
+        <source>Job details · %1</source>
+        <translation>Detalles de la tarea · %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="218"/>
+        <source>Running: %1</source>
+        <translation>En curso: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="219"/>
+        <source>Queued: %1</source>
+        <translation>En cola: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="222"/>
+        <source>Longest running: %1</source>
+        <translation>Tarea con más tiempo en ejecución: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="225"/>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Tareas simultáneas: hasta %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="227"/>
+        <source>Shared I/O threads</source>
+        <translation>Hilos de E/S compartidos</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="229"/>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Lecturas simultáneas para calcular el hash: hasta %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="231"/>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Las escrituras pendientes en este disco limitan las descargas.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="8"/>
+        <source>Disk I/O</source>
+        <translation>E/S de disco</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="12"/>
+        <source>I/O threads:</source>
+        <translation>Hilos de E/S:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="20"/>
+        <source>Hashing threads:</source>
+        <translation>Hilos de cálculo de hash:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="28"/>
+        <source>Queued I/O jobs:</source>
+        <translation>Tareas de E/S en cola:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="36"/>
+        <source>Total pending writes:</source>
+        <translation>Total pendiente de escritura:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="47"/>
+        <source>Disk queues</source>
+        <translation>Colas de disco</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="58"/>
+        <source>Disk</source>
+        <translation>Disco</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="61"/>
+        <source>Running</source>
+        <translation>En curso</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="64"/>
+        <source>Queued</source>
+        <translation>En cola</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="67"/>
+        <source>Longest wait</source>
+        <translation>Espera máxima</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="73"/>
+        <source>Read speed</source>
+        <translation>Vel. de lectura</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="76"/>
+        <source>Write speed</source>
+        <translation>Vel. de escritura</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="79"/>
+        <source>Status</source>
+        <translation>Estado</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="85"/>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Las velocidades son promedios de los últimos 5 segundos. Las tareas que abarcan varios discos se muestran en cada uno y se cuentan una sola vez en el total.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="125"/>
+        <source>Peers and latency</source>
+        <translation>Pares y latencia</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="129"/>
+        <source>Peers waiting for writes:</source>
+        <translation>Pares esperando escritura:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="137"/>
+        <source>Peers waiting for reads:</source>
+        <translation>Pares esperando lectura:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="145"/>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Espera media (últimos 5 segundos):</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="153"/>
+        <source>Peer request latency:</source>
+        <translation>Latencia de solicitudes de pares:</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="85"/>
+        <source>Overview</source>
+        <translation>Resumen</translation>
+    </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="14"/>
         <source>Statistics</source>
@@ -11116,7 +11411,7 @@ Presione el boton &quot;Plugins de búsqueda...&quot; ubicado abajo a la derecha
     <message>
         <location filename="../gui/statsdialog.cpp" line="111"/>
         <source>%1 μs</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 μs</translation>
     </message>
 </context>
 <context>

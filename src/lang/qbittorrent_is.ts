@@ -11884,7 +11884,302 @@ Click the &quot;Search plugins...&quot; button at the bottom right of the window
     </message>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="64"/>
+        <source>Disk %1</source>
+        <translation>Diskur %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="72"/>
+        <source>%1 (remote)</source>
+        <translation>%1 (fjartengdur)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="80"/>
+        <source>Reads %1</source>
+        <translation>Lestur %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="82"/>
+        <source>Writes %1</source>
+        <translation>Skrifun %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="84"/>
+        <source>Hash checks %1</source>
+        <translation>Prófun tætigildis %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="86"/>
+        <source>Other %1</source>
+        <translation>Annað %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="87"/>
+        <source>None</source>
+        <translation>Engin</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="92"/>
+        <source>Read</source>
+        <translation>Lestur</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="93"/>
+        <source>Write</source>
+        <translation>Skrifun</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="94"/>
+        <source>Writeback</source>
+        <translation>Skrifun úr skyndiminni</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="95"/>
+        <source>Hash check</source>
+        <translation>Prófun tætigildis</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="96"/>
+        <source>Other</source>
+        <translation>Annað</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="101"/>
+        <source>Write limit reached</source>
+        <translation>Skrifmörkum náð</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="102"/>
+        <source>Reading and writing</source>
+        <translation>Les og skrifar</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="103"/>
+        <source>Writing</source>
+        <translation>Skrifar</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="104"/>
+        <source>Reading</source>
+        <translation>Les</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="105"/>
+        <source>Hashing</source>
+        <translation>Reiknar tætigildi</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="106"/>
+        <source>Busy</source>
+        <translation>Upptekinn</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="107"/>
+        <source>Waiting</source>
+        <translation>Bíður</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="108"/>
+        <location filename="../gui/diskiostatswidget.ui" line="70"/>
+        <source>Pending writes</source>
+        <translation>Skrifanir í bið</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="109"/>
+        <source>Idle</source>
+        <translation>Óvirkur</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="126"/>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Virk verk og hámark á disk, ef það er tilgreint. Sameinaðar lestrarbeiðnir taka eitt pláss.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="127"/>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Biðtími elsta verksins í biðröðinni.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="128"/>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Móttekin gögn sem enn á eftir að skrifa, þar á meðal blokkir í skyndiminni.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="136"/>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Inntak/úttak disks · %1 · Tæki: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="139"/>
+        <source> (configured %1)</source>
+        <translation> (stillt á %1)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="141"/>
+        <source>Shared</source>
+        <translation>Sameiginlegir</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="144"/>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (heildarmörkum náð)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="209"/>
+        <location filename="../gui/diskiostatswidget.ui" line="94"/>
+        <source>Job details</source>
+        <translation>Upplýsingar um verk</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="210"/>
+        <source>No active disks</source>
+        <translation>Engir virkir diskar</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="217"/>
+        <source>Job details · %1</source>
+        <translation>Upplýsingar um verk · %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="218"/>
+        <source>Running: %1</source>
+        <translation>Í gangi: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="219"/>
+        <source>Queued: %1</source>
+        <translation>Í biðröð: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="222"/>
+        <source>Longest running: %1</source>
+        <translation>Verk sem hefur keyrt lengst: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="225"/>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Samtímis verk: að hámarki %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="227"/>
+        <source>Shared I/O threads</source>
+        <translation>Sameiginlegir inn-/úttaksþræðir</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="229"/>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Samtímis lestur fyrir tætigildi: að hámarki %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="231"/>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Skrifanir í bið á þessum diski takmarka niðurhal.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="8"/>
+        <source>Disk I/O</source>
+        <translation>Inntak/úttak disks</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="12"/>
+        <source>I/O threads:</source>
+        <translation>Inn-/úttaksþræðir:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="20"/>
+        <source>Hashing threads:</source>
+        <translation>Þræðir fyrir tætigildi:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="28"/>
+        <source>Queued I/O jobs:</source>
+        <translation>Inn-/úttaksverk í bið:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="36"/>
+        <source>Total pending writes:</source>
+        <translation>Samtals óskrifað:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="47"/>
+        <source>Disk queues</source>
+        <translation>Biðraðir diska</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="58"/>
+        <source>Disk</source>
+        <translation>Diskur</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="61"/>
+        <source>Running</source>
+        <translation>Í gangi</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="64"/>
+        <source>Queued</source>
+        <translation>Í biðröð</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="67"/>
+        <source>Longest wait</source>
+        <translation>Lengsta bið</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="73"/>
+        <source>Read speed</source>
+        <translation>Leshraði</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="76"/>
+        <source>Write speed</source>
+        <translation>Skrifhraði</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="79"/>
+        <source>Status</source>
+        <translation>Staða</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="85"/>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Hraðinn er meðaltal síðustu 5 sekúndna. Verk sem ná yfir marga diska birtast á hverjum diski en telja aðeins einu sinni í heildinni.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="125"/>
+        <source>Peers and latency</source>
+        <translation>Jafningjar og töf</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="129"/>
+        <source>Peers waiting for writes:</source>
+        <translation>Jafningjar sem bíða eftir skrifun:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="137"/>
+        <source>Peers waiting for reads:</source>
+        <translation>Jafningjar sem bíða eftir lestri:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="145"/>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Meðalbið (síðustu 5 sekúndur):</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="153"/>
+        <source>Peer request latency:</source>
+        <translation>Töf á beiðnum jafningja:</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="85"/>
+        <source>Overview</source>
+        <translation>Yfirlit</translation>
+    </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="14"/>
         <source>Statistics</source>
@@ -11893,97 +12188,97 @@ Click the &quot;Search plugins...&quot; button at the bottom right of the window
     <message>
         <location filename="../gui/statsdialog.ui" line="38"/>
         <source>User statistics</source>
-        <translation type="unfinished"></translation>
+        <translation>Tölfræði notanda</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="117"/>
         <source>Cache statistics</source>
-        <translation type="unfinished"></translation>
+        <translation>Tölfræði skyndiminnis</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="123"/>
         <source>Read cache hits:</source>
-        <translation type="unfinished"></translation>
+        <translation>Lestur úr skyndiminni:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="202"/>
         <source>Average time in queue:</source>
-        <translation type="unfinished"></translation>
+        <translation>Meðalbið í biðröð:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="230"/>
         <source>The time it takes from receiving a request from a peer until we&apos;re sending the response back on the socket</source>
-        <translation type="unfinished"></translation>
+        <translation>Tíminn frá því að beiðni berst frá jafningja þar til svar er sent um sökkulinn</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="233"/>
         <source>Request latency:</source>
-        <translation type="unfinished"></translation>
+        <translation>Töf á beiðni:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="250"/>
         <source>Tracker statistics</source>
-        <translation type="unfinished"></translation>
+        <translation>Tölfræði rekjara</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="256"/>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilkynningar til rekjara í biðröð:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="100"/>
         <source>Connected peers:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tengdir jafningjar:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="72"/>
         <source>All-time share ratio:</source>
-        <translation type="unfinished"></translation>
+        <translation>Heildarhlutfall deilingar:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="58"/>
         <source>All-time download:</source>
-        <translation type="unfinished"></translation>
+        <translation>Alls sótt:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="86"/>
         <source>Session waste:</source>
-        <translation type="unfinished"></translation>
+        <translation>Sóun í setu:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="44"/>
         <source>All-time upload:</source>
-        <translation type="unfinished"></translation>
+        <translation>Alls sent:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="137"/>
         <source>Total buffer size:</source>
-        <translation type="unfinished"></translation>
+        <translation>Heildarstærð biðminnis:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="154"/>
         <source>Performance statistics</source>
-        <translation type="unfinished"></translation>
+        <translation>Afkastatölfræði</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="188"/>
         <source>Queued I/O jobs:</source>
-        <translation type="unfinished"></translation>
+        <translation>Inn-/úttaksverk í bið:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="160"/>
         <source>Write cache overload:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ofálag á skrifskyndiminni:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="174"/>
         <source>Read cache overload:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ofálag á lesskyndiminni:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="216"/>
         <source>Total queued size:</source>
-        <translation type="unfinished"></translation>
+        <translation>Heildarstærð biðraðar:</translation>
     </message>
     <message>
         <source>OK</source>
@@ -11992,7 +12287,7 @@ Click the &quot;Search plugins...&quot; button at the bottom right of the window
     <message>
         <location filename="../gui/statsdialog.cpp" line="111"/>
         <source>%1 μs</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 μs</translation>
     </message>
 </context>
 <context>

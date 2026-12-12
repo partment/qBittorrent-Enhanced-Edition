@@ -1,78 +1,146 @@
-<div id="statisticsContent">
-    <h3>QBT_TR(User statistics)QBT_TR[CONTEXT=StatsDialog]</h3>
-    <table style="width:100%">
-        <tbody>
-            <tr>
-                <td>QBT_TR(All-time upload:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="AlltimeUL" class="statisticsValue"></td>
-            </tr>
-            <tr>
-                <td>QBT_TR(All-time download:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="AlltimeDL" class="statisticsValue"></td>
-            </tr>
-            <tr>
-                <td>QBT_TR(All-time share ratio:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="GlobalRatio" class="statisticsValue"></td>
-            </tr>
-            <tr>
-                <td>QBT_TR(Session waste:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="TotalWastedSession" class="statisticsValue"></td>
-            </tr>
-            <tr>
-                <td>QBT_TR(Connected peers:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="TotalPeerConnections" class="statisticsValue"></td>
-            </tr>
-        </tbody>
-    </table>
-    <h3>QBT_TR(Cache statistics)QBT_TR[CONTEXT=StatsDialog]</h3>
-    <table style="width:100%">
-        <tbody>
-            <tr>
-                <td>QBT_TR(Read cache hits:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="ReadCacheHits" class="statisticsValue"></td>
-            </tr>
-            <tr>
-                <td>QBT_TR(Total buffer size:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="TotalBuffersSize" class="statisticsValue"></td>
-            </tr>
-        </tbody>
-    </table>
-    <h3>QBT_TR(Performance statistics)QBT_TR[CONTEXT=StatsDialog]</h3>
-    <table style="width:100%">
-        <tbody>
-            <tr>
-                <td>QBT_TR(Write cache overload:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="WriteCacheOverload" class="statisticsValue"></td>
-            </tr>
-            <tr>
-                <td>QBT_TR(Read cache overload:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="ReadCacheOverload" class="statisticsValue"></td>
-            </tr>
-            <tr>
-                <td>QBT_TR(Queued I/O jobs:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="QueuedIOJobs" class="statisticsValue"></td>
-            </tr>
-            <tr>
-                <td>QBT_TR(Average time in queue:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="AverageTimeInQueue" class="statisticsValue"></td>
-            </tr>
-            <tr>
-                <td>QBT_TR(Total queued size:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="TotalQueuedSize" class="statisticsValue"></td>
-            </tr>
-            <tr>
-                <td title="QBT_TR(The time it takes from receiving a request from a peer until we're sending the response back on the socket)QBT_TR[CONTEXT=StatsDialog]">QBT_TR(Request latency:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="RequestLatency" class="statisticsValue"></td>
-            </tr>
-        </tbody>
-    </table>
-    <h3>QBT_TR(Tracker statistics)QBT_TR[CONTEXT=StatsDialog]</h3>
-    <table style="width:100%">
-        <tbody>
-            <tr>
-                <td>QBT_TR(Queued tracker announces:)QBT_TR[CONTEXT=StatsDialog]</td>
-                <td id="queuedTrackerAnnounces" class="statisticsValue"></td>
-            </tr>
-        </tbody>
-    </table>
+<div id="statisticsContent" dir="auto">
+    <nav id="statisticsTabs" hidden>
+        <button type="button" id="overviewTab">QBT_TR(Overview)QBT_TR[CONTEXT=StatsDialog]</button>
+        <button type="button" id="diskTab">QBT_TR(Performance statistics)QBT_TR[CONTEXT=StatsDialog]</button>
+    </nav>
+    <div id="statisticsOverview">
+        <h3>QBT_TR(User statistics)QBT_TR[CONTEXT=StatsDialog]</h3>
+        <table style="width:100%">
+            <tbody>
+                <tr>
+                    <td>QBT_TR(All-time upload:)QBT_TR[CONTEXT=StatsDialog]</td>
+                    <td id="AlltimeUL" class="statisticsValue"></td>
+                </tr>
+                <tr>
+                    <td>QBT_TR(All-time download:)QBT_TR[CONTEXT=StatsDialog]</td>
+                    <td id="AlltimeDL" class="statisticsValue"></td>
+                </tr>
+                <tr>
+                    <td>QBT_TR(All-time share ratio:)QBT_TR[CONTEXT=StatsDialog]</td>
+                    <td id="GlobalRatio" class="statisticsValue"></td>
+                </tr>
+                <tr>
+                    <td>QBT_TR(Session waste:)QBT_TR[CONTEXT=StatsDialog]</td>
+                    <td id="TotalWastedSession" class="statisticsValue"></td>
+                </tr>
+                <tr>
+                    <td>QBT_TR(Connected peers:)QBT_TR[CONTEXT=StatsDialog]</td>
+                    <td id="TotalPeerConnections" class="statisticsValue"></td>
+                </tr>
+            </tbody>
+        </table>
+        <h3>QBT_TR(Cache statistics)QBT_TR[CONTEXT=StatsDialog]</h3>
+        <table style="width:100%">
+            <tbody>
+                <tr>
+                    <td>QBT_TR(Read cache hits:)QBT_TR[CONTEXT=StatsDialog]</td>
+                    <td id="ReadCacheHits" class="statisticsValue"></td>
+                </tr>
+                <tr>
+                    <td>QBT_TR(Total buffer size:)QBT_TR[CONTEXT=StatsDialog]</td>
+                    <td id="TotalBuffersSize" class="statisticsValue"></td>
+                </tr>
+            </tbody>
+        </table>
+        <div id="legacyPerformance">
+            <h3>QBT_TR(Performance statistics)QBT_TR[CONTEXT=StatsDialog]</h3>
+            <table style="width:100%">
+                <tbody>
+                    <tr>
+                        <td>QBT_TR(Write cache overload:)QBT_TR[CONTEXT=StatsDialog]</td>
+                        <td id="WriteCacheOverload" class="statisticsValue"></td>
+                    </tr>
+                    <tr>
+                        <td>QBT_TR(Read cache overload:)QBT_TR[CONTEXT=StatsDialog]</td>
+                        <td id="ReadCacheOverload" class="statisticsValue"></td>
+                    </tr>
+                    <tr>
+                        <td>QBT_TR(Queued I/O jobs:)QBT_TR[CONTEXT=StatsDialog]</td>
+                        <td id="QueuedIOJobs" class="statisticsValue"></td>
+                    </tr>
+                    <tr>
+                        <td>QBT_TR(Average time in queue:)QBT_TR[CONTEXT=StatsDialog]</td>
+                        <td id="AverageTimeInQueue" class="statisticsValue"></td>
+                    </tr>
+                    <tr>
+                        <td>QBT_TR(Total queued size:)QBT_TR[CONTEXT=StatsDialog]</td>
+                        <td id="TotalQueuedSize" class="statisticsValue"></td>
+                    </tr>
+                    <tr>
+                        <td title="QBT_TR(The time it takes from receiving a request from a peer until we're sending the response back on the socket)QBT_TR[CONTEXT=StatsDialog]">QBT_TR(Request latency:)QBT_TR[CONTEXT=StatsDialog]</td>
+                        <td id="RequestLatency" class="statisticsValue"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <h3>QBT_TR(Tracker statistics)QBT_TR[CONTEXT=StatsDialog]</h3>
+        <table style="width:100%">
+            <tbody>
+                <tr>
+                    <td>QBT_TR(Queued tracker announces:)QBT_TR[CONTEXT=StatsDialog]</td>
+                    <td id="queuedTrackerAnnounces" class="statisticsValue"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div id="diskPerformance" hidden>
+        <p id="diskStatsError" hidden>QBT_TR(Disk statistics are unavailable.)QBT_TR[CONTEXT=DiskIOStatsWidget]</p>
+        <div id="diskSnapshot" hidden>
+            <h3 id="diskPool"></h3>
+            <table class="diskSummary">
+                <tbody>
+                    <tr>
+                        <td>QBT_TR(I/O threads:)QBT_TR[CONTEXT=DiskIOStatsWidget]</td>
+                        <td id="diskThreads" class="statisticsValue"></td>
+                        <td>QBT_TR(Hashing threads:)QBT_TR[CONTEXT=DiskIOStatsWidget]</td>
+                        <td id="diskHashThreads" class="statisticsValue"></td>
+                    </tr>
+                    <tr>
+                        <td>QBT_TR(Queued I/O jobs:)QBT_TR[CONTEXT=DiskIOStatsWidget]</td>
+                        <td id="diskQueued" class="statisticsValue"></td>
+                        <td>QBT_TR(Total pending writes:)QBT_TR[CONTEXT=DiskIOStatsWidget]</td>
+                        <td id="diskPending" class="statisticsValue"></td>
+                    </tr>
+                </tbody>
+            </table>
+            <h3>QBT_TR(Disk queues)QBT_TR[CONTEXT=DiskIOStatsWidget]</h3>
+            <div class="diskTableContainer">
+                <table id="diskTable">
+                    <thead>
+                        <tr>
+                            <th scope="col">QBT_TR(Disk)QBT_TR[CONTEXT=DiskIOStatsWidget]</th>
+                            <th scope="col" title="QBT_TR(Current jobs and the per-disk limit, if any. A batch of reads uses one slot.)QBT_TR[CONTEXT=DiskIOStatsWidget]">QBT_TR(Running)QBT_TR[CONTEXT=DiskIOStatsWidget]</th>
+                            <th scope="col">QBT_TR(Queued)QBT_TR[CONTEXT=DiskIOStatsWidget]</th>
+                            <th scope="col" title="QBT_TR(Time spent waiting by the oldest job still in the queue.)QBT_TR[CONTEXT=DiskIOStatsWidget]">QBT_TR(Longest wait)QBT_TR[CONTEXT=DiskIOStatsWidget]</th>
+                            <th scope="col" title="QBT_TR(Data accepted but not yet written, including cached blocks.)QBT_TR[CONTEXT=DiskIOStatsWidget]">QBT_TR(Pending writes)QBT_TR[CONTEXT=DiskIOStatsWidget]</th>
+                            <th scope="col">QBT_TR(Read speed)QBT_TR[CONTEXT=DiskIOStatsWidget]</th>
+                            <th scope="col">QBT_TR(Write speed)QBT_TR[CONTEXT=DiskIOStatsWidget]</th>
+                            <th scope="col">QBT_TR(Status)QBT_TR[CONTEXT=DiskIOStatsWidget]</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <p>QBT_TR(Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.)QBT_TR[CONTEXT=DiskIOStatsWidget]</p>
+            <h3 id="diskDetailTitle"></h3>
+            <div id="diskDetails"></div>
+            <h3>QBT_TR(Peers and latency)QBT_TR[CONTEXT=DiskIOStatsWidget]</h3>
+            <table class="diskSummary">
+                <tbody>
+                    <tr>
+                        <td>QBT_TR(Peers waiting for writes:)QBT_TR[CONTEXT=DiskIOStatsWidget]</td>
+                        <td id="diskWritePeers" class="statisticsValue"></td>
+                        <td>QBT_TR(Peers waiting for reads:)QBT_TR[CONTEXT=DiskIOStatsWidget]</td>
+                        <td id="diskReadPeers" class="statisticsValue"></td>
+                    </tr>
+                    <tr>
+                        <td>QBT_TR(Average wait (last 5 seconds):)QBT_TR[CONTEXT=DiskIOStatsWidget]</td>
+                        <td id="diskWait" class="statisticsValue"></td>
+                        <td>QBT_TR(Peer request latency:)QBT_TR[CONTEXT=DiskIOStatsWidget]</td>
+                        <td id="diskLatency" class="statisticsValue"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
 </div>

@@ -206,6 +206,13 @@ void CustomDiskIOThread::update_stats_counters(lt::counters &counters) const
     m_nativeDiskIO->update_stats_counters(counters);
 }
 
+#ifdef TORRENT_DISK_IO_STATS_VERSION
+lt::disk_io_stats CustomDiskIOThread::get_disk_io_stats() const
+{
+    return m_nativeDiskIO->get_disk_io_stats();
+}
+#endif
+
 std::vector<lt::open_file_state> CustomDiskIOThread::get_status(lt::storage_index_t index) const
 {
     return m_nativeDiskIO->get_status(index);

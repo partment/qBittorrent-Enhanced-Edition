@@ -2967,86 +2967,321 @@ DNS रिबाइन्डिङ आक्रमणबाट बचाउन�
     <name>SpeedLimitDialog</name>
 </context>
 <context>
-    <name>StatsDialog</name>
+    <name>DiskIOStatsWidget</name>
     <message>
-        <source>Statistics</source>
-        <translation type="unfinished" />
+        <source>Disk %1</source>
+        <translation>डिस्क %1</translation>
     </message>
     <message>
-        <source>User statistics</source>
-        <translation type="unfinished" />
+        <source>%1 (remote)</source>
+        <translation>%1 (टाढाको)</translation>
     </message>
     <message>
-        <source>Cache statistics</source>
-        <translation type="unfinished" />
+        <source>Reads %1</source>
+        <translation>पढ्ने %1</translation>
     </message>
     <message>
-        <source>Read cache hits:</source>
-        <translation type="unfinished" />
+        <source>Writes %1</source>
+        <translation>लेख्ने %1</translation>
     </message>
     <message>
-        <source>Average time in queue:</source>
-        <translation type="unfinished" />
+        <source>Hash checks %1</source>
+        <translation>ह्यास जाँच %1</translation>
     </message>
     <message>
-        <source>Connected peers:</source>
-        <translation type="unfinished" />
+        <source>Other %1</source>
+        <translation>अन्य %1</translation>
     </message>
     <message>
-        <source>All-time share ratio:</source>
-        <translation type="unfinished" />
+        <source>None</source>
+        <translation>कुनै छैन</translation>
     </message>
     <message>
-        <source>All-time download:</source>
-        <translation type="unfinished" />
+        <source>Read</source>
+        <translation>पढ्ने</translation>
     </message>
     <message>
-        <source>Session waste:</source>
-        <translation type="unfinished" />
+        <source>Write</source>
+        <translation>लेख्ने</translation>
     </message>
     <message>
-        <source>All-time upload:</source>
-        <translation type="unfinished" />
+        <source>Writeback</source>
+        <translation>क्यासबाट लेख्ने</translation>
     </message>
     <message>
-        <source>Total buffer size:</source>
-        <translation type="unfinished" />
+        <source>Hash check</source>
+        <translation>ह्यास जाँच</translation>
     </message>
     <message>
-        <source>Performance statistics</source>
-        <translation type="unfinished" />
+        <source>Other</source>
+        <translation>अन्य</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>लेख्ने सीमा पुग्यो</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>पढ्दै र लेख्दै</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>लेख्दै</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>पढ्दै</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>ह्यास गणना हुँदैछ</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>व्यस्त</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>पर्खँदै</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>लेख्न बाँकी</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>निष्क्रिय</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>चलिरहेका काम र तोकिएको भए प्रत्येक डिस्कको सीमा। समूहमा पढिने अनुरोधहरूले एउटै स्थान लिन्छन्।</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>लाममा सबैभन्दा लामो समयदेखि पर्खिरहेको कामको प्रतीक्षा समय।</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>क्यासका ब्लकहरू सहित प्राप्त भइसकेका तर लेख्न बाँकी डाटा।</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>डिस्क I/O · %1 · उपकरणहरू: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (तोकिएको मान %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>साझा</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (समग्र सीमा पुग्यो)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>कामको विवरण</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>कुनै सक्रिय डिस्क छैन</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>कामको विवरण · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>चलिरहेका: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>लाममा: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>सबैभन्दा लामो समयदेखि चलिरहेको काम: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>एकै पटक बढीमा %1 काम</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>साझा I/O थ्रेडहरू</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>ह्यासका लागि एकै पटक बढीमा %1 वटा पढ्ने अनुरोध</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>यस डिस्कमा लेख्न बाँकी डाटाका कारण डाउनलोड सीमित भएको छ।</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>I/O थ्रेडहरू:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>ह्यास गणना गर्ने थ्रेडहरू:</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
-        <translation type="unfinished" />
+        <translation>लाममा रहेका I/O कामहरू:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>लेख्न बाँकी कुल डाटा:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>डिस्कका लामहरू</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>डिस्क</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>चलिरहेका</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>लाममा</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>सबैभन्दा लामो प्रतीक्षा</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>पढ्ने गति</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>लेख्ने गति</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>स्थिति</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>गति पछिल्ला ५ सेकेन्डको औसत हो। धेरै डिस्कमा फैलिएका काम हरेक डिस्कमा देखिन्छन् र कुलमा एक पटक मात्र गनिन्छन्।</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>पियर र ढिलाइ</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>लेख्न पर्खिरहेका पियरहरू:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>पढ्न पर्खिरहेका पियरहरू:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>औसत प्रतीक्षा (पछिल्ला ५ सेकेन्ड):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>पियर अनुरोधको ढिलाइ:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>डिस्कको तथ्याङ्क उपलब्ध छैन।</translation>
+    </message>
+</context>
+<context>
+    <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>सिंहावलोकन</translation>
+    </message>
+    <message>
+        <source>Statistics</source>
+        <translation>तथ्याङ्क</translation>
+    </message>
+    <message>
+        <source>User statistics</source>
+        <translation>प्रयोगकर्ताको तथ्याङ्क</translation>
+    </message>
+    <message>
+        <source>Cache statistics</source>
+        <translation>क्यासको तथ्याङ्क</translation>
+    </message>
+    <message>
+        <source>Read cache hits:</source>
+        <translation>क्यासबाट सफलतापूर्वक पढिएको:</translation>
+    </message>
+    <message>
+        <source>Average time in queue:</source>
+        <translation>लाममा औसत प्रतीक्षा समय:</translation>
+    </message>
+    <message>
+        <source>Connected peers:</source>
+        <translation>जोडिएका पियरहरू:</translation>
+    </message>
+    <message>
+        <source>All-time share ratio:</source>
+        <translation>हालसम्मको साझेदारी अनुपात:</translation>
+    </message>
+    <message>
+        <source>All-time download:</source>
+        <translation>हालसम्मको कुल डाउनलोड:</translation>
+    </message>
+    <message>
+        <source>Session waste:</source>
+        <translation>यस सत्रमा खेर गएको डाटा:</translation>
+    </message>
+    <message>
+        <source>All-time upload:</source>
+        <translation>हालसम्मको कुल अपलोड:</translation>
+    </message>
+    <message>
+        <source>Total buffer size:</source>
+        <translation>बफरको कुल आकार:</translation>
+    </message>
+    <message>
+        <source>Performance statistics</source>
+        <translation>कार्यसम्पादन तथ्याङ्क</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>लाममा रहेका I/O कामहरू:</translation>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation type="unfinished" />
+        <translation>लेखन क्यासमा अत्यधिक भार:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation type="unfinished" />
+        <translation>पठन क्यासमा अत्यधिक भार:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
-        <translation type="unfinished" />
+        <translation>लामको कुल आकार:</translation>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>ट्र्याकरको तथ्याङ्क</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>लाममा रहेका ट्र्याकर घोषणाहरू:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>अनुरोधको ढिलाइ:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>पियरबाट अनुरोध प्राप्त भएदेखि सकेटमार्फत जवाफ पठाउँदासम्मको समय</translation>
     </message>
 </context>
 <context>

@@ -10976,7 +10976,302 @@ Klik butang &quot;Gelintar pemalam...&quot; di bahagian bawah kanan tetingkap un
     </message>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="64"/>
+        <source>Disk %1</source>
+        <translation>Cakera %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="72"/>
+        <source>%1 (remote)</source>
+        <translation>%1 (jauh)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="80"/>
+        <source>Reads %1</source>
+        <translation>Baca %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="82"/>
+        <source>Writes %1</source>
+        <translation>Tulis %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="84"/>
+        <source>Hash checks %1</source>
+        <translation>Semakan cincangan %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="86"/>
+        <source>Other %1</source>
+        <translation>Lain-lain %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="87"/>
+        <source>None</source>
+        <translation>Tiada</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="92"/>
+        <source>Read</source>
+        <translation>Baca</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="93"/>
+        <source>Write</source>
+        <translation>Tulis</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="94"/>
+        <source>Writeback</source>
+        <translation>Tulis balik</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="95"/>
+        <source>Hash check</source>
+        <translation>Semakan cincangan</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="96"/>
+        <source>Other</source>
+        <translation>Lain-lain</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="101"/>
+        <source>Write limit reached</source>
+        <translation>Had penulisan dicapai</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="102"/>
+        <source>Reading and writing</source>
+        <translation>Membaca dan menulis</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="103"/>
+        <source>Writing</source>
+        <translation>Menulis</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="104"/>
+        <source>Reading</source>
+        <translation>Membaca</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="105"/>
+        <source>Hashing</source>
+        <translation>Mengira cincangan</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="106"/>
+        <source>Busy</source>
+        <translation>Sibuk</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="107"/>
+        <source>Waiting</source>
+        <translation>Menunggu</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="108"/>
+        <location filename="../gui/diskiostatswidget.ui" line="70"/>
+        <source>Pending writes</source>
+        <translation>Penulisan tertunda</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="109"/>
+        <source>Idle</source>
+        <translation>Melahu</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="126"/>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Tugas yang sedang dijalankan dan had setiap cakera, jika ada. Bacaan berkumpulan menggunakan satu slot.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="127"/>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Tempoh menunggu bagi tugas yang paling lama dalam baris gilir.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="128"/>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Data yang diterima tetapi belum ditulis, termasuk blok dalam cache.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="136"/>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>I/O cakera · %1 · Peranti: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="139"/>
+        <source> (configured %1)</source>
+        <translation> (ditetapkan %1)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="141"/>
+        <source>Shared</source>
+        <translation>Dikongsi</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="144"/>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (had sejagat dicapai)</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="209"/>
+        <location filename="../gui/diskiostatswidget.ui" line="94"/>
+        <source>Job details</source>
+        <translation>Butiran tugas</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="210"/>
+        <source>No active disks</source>
+        <translation>Tiada cakera aktif</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="217"/>
+        <source>Job details · %1</source>
+        <translation>Butiran tugas · %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="218"/>
+        <source>Running: %1</source>
+        <translation>Berjalan: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="219"/>
+        <source>Queued: %1</source>
+        <translation>Dalam giliran: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="222"/>
+        <source>Longest running: %1</source>
+        <translation>Tugas paling lama berjalan: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="225"/>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Tugas serentak: maksimum %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="227"/>
+        <source>Shared I/O threads</source>
+        <translation>Jaluran I/O dikongsi</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="229"/>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Bacaan serentak untuk cincangan: maksimum %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.cpp" line="231"/>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Penulisan tertunda pada cakera ini mengehadkan muat turun.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="8"/>
+        <source>Disk I/O</source>
+        <translation>I/O cakera</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="12"/>
+        <source>I/O threads:</source>
+        <translation>Jaluran I/O:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="20"/>
+        <source>Hashing threads:</source>
+        <translation>Jaluran cincangan:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="28"/>
+        <source>Queued I/O jobs:</source>
+        <translation>Tugas I/O dalam baris gilir:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="36"/>
+        <source>Total pending writes:</source>
+        <translation>Jumlah penulisan tertunda:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="47"/>
+        <source>Disk queues</source>
+        <translation>Baris gilir cakera</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="58"/>
+        <source>Disk</source>
+        <translation>Cakera</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="61"/>
+        <source>Running</source>
+        <translation>Berjalan</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="64"/>
+        <source>Queued</source>
+        <translation>Dalam giliran</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="67"/>
+        <source>Longest wait</source>
+        <translation>Menunggu paling lama</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="73"/>
+        <source>Read speed</source>
+        <translation>Kelajuan baca</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="76"/>
+        <source>Write speed</source>
+        <translation>Kelajuan tulis</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="79"/>
+        <source>Status</source>
+        <translation>Status</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="85"/>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Kelajuan ialah purata bagi 5 saat terakhir. Tugas yang melibatkan beberapa cakera dipaparkan pada setiap cakera dan dikira sekali sahaja dalam jumlah keseluruhan.</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="125"/>
+        <source>Peers and latency</source>
+        <translation>Rakan dan kependaman</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="129"/>
+        <source>Peers waiting for writes:</source>
+        <translation>Rakan menunggu penulisan:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="137"/>
+        <source>Peers waiting for reads:</source>
+        <translation>Rakan menunggu pembacaan:</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="145"/>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Purata masa menunggu (5 saat terakhir):</translation>
+    </message>
+    <message>
+        <location filename="../gui/diskiostatswidget.ui" line="153"/>
+        <source>Peer request latency:</source>
+        <translation>Kependaman permintaan rakan:</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <location filename="../gui/statsdialog.cpp" line="85"/>
+        <source>Overview</source>
+        <translation>Gambaran keseluruhan</translation>
+    </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="14"/>
         <source>Statistics</source>
@@ -11005,22 +11300,22 @@ Klik butang &quot;Gelintar pemalam...&quot; di bahagian bawah kanan tetingkap un
     <message>
         <location filename="../gui/statsdialog.ui" line="230"/>
         <source>The time it takes from receiving a request from a peer until we&apos;re sending the response back on the socket</source>
-        <translation type="unfinished"></translation>
+        <translation>Masa dari penerimaan permintaan rakan sehingga jawapan dihantar melalui soket</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="233"/>
         <source>Request latency:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kependaman permintaan:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="250"/>
         <source>Tracker statistics</source>
-        <translation type="unfinished"></translation>
+        <translation>Statistik penjejak</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="256"/>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished"></translation>
+        <translation>Pengumuman penjejak dalam baris gilir:</translation>
     </message>
     <message>
         <location filename="../gui/statsdialog.ui" line="100"/>
@@ -11084,7 +11379,7 @@ Klik butang &quot;Gelintar pemalam...&quot; di bahagian bawah kanan tetingkap un
     <message>
         <location filename="../gui/statsdialog.cpp" line="111"/>
         <source>%1 μs</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 μs</translation>
     </message>
 </context>
 <context>

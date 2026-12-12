@@ -3081,86 +3081,321 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
-    <name>StatsDialog</name>
+    <name>DiskIOStatsWidget</name>
     <message>
-        <source>Statistics</source>
-        <translation type="unfinished" />
+        <source>Disk %1</source>
+        <translation>Disk %1</translation>
     </message>
     <message>
-        <source>User statistics</source>
-        <translation type="unfinished" />
+        <source>%1 (remote)</source>
+        <translation>%1 (masofaviy)</translation>
     </message>
     <message>
-        <source>Cache statistics</source>
-        <translation type="unfinished" />
+        <source>Reads %1</source>
+        <translation>Oʻqish %1</translation>
     </message>
     <message>
-        <source>Read cache hits:</source>
-        <translation type="unfinished" />
+        <source>Writes %1</source>
+        <translation>Yozish %1</translation>
     </message>
     <message>
-        <source>Average time in queue:</source>
-        <translation type="unfinished" />
+        <source>Hash checks %1</source>
+        <translation>Xeshni tekshirish %1</translation>
     </message>
     <message>
-        <source>Connected peers:</source>
-        <translation type="unfinished" />
+        <source>Other %1</source>
+        <translation>Boshqa %1</translation>
     </message>
     <message>
-        <source>All-time share ratio:</source>
-        <translation type="unfinished" />
+        <source>None</source>
+        <translation>Yoʻq</translation>
     </message>
     <message>
-        <source>All-time download:</source>
-        <translation type="unfinished" />
+        <source>Read</source>
+        <translation>Oʻqish</translation>
     </message>
     <message>
-        <source>Session waste:</source>
-        <translation type="unfinished" />
+        <source>Write</source>
+        <translation>Yozish</translation>
     </message>
     <message>
-        <source>All-time upload:</source>
-        <translation type="unfinished" />
+        <source>Writeback</source>
+        <translation>Keshdan yozish</translation>
     </message>
     <message>
-        <source>Total buffer size:</source>
-        <translation type="unfinished" />
+        <source>Hash check</source>
+        <translation>Xeshni tekshirish</translation>
     </message>
     <message>
-        <source>Performance statistics</source>
-        <translation type="unfinished" />
+        <source>Other</source>
+        <translation>Boshqa</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Yozish chegarasiga yetildi</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Oʻqish va yozish</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Yozilmoqda</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Oʻqilmoqda</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Xesh hisoblanmoqda</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Band</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Kutilmoqda</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Yozishni kutmoqda</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Boʻsh</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Bajarilayotgan vazifalar va disk uchun belgilangan chegara, agar mavjud boʻlsa. Guruhlangan oʻqish soʻrovlari bitta joy egallaydi.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Navbatda eng uzoq turgan vazifaning kutish vaqti.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Qabul qilingan, lekin hali yozilmagan maʼlumotlar, jumladan keshdagi bloklar.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Diskka kiritish/chiqarish · %1 · Qurilmalar: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (belgilangan qiymat %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Umumiy</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (umumiy chegaraga yetildi)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Vazifa tafsilotlari</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Faol disklar yoʻq</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Vazifa tafsilotlari · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Bajarilmoqda: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Navbatda: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Eng uzoq bajarilayotgan vazifa: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Bir vaqtda koʻpi bilan %1 ta vazifa</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Umumiy kiritish/chiqarish oqimlari</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Xesh uchun bir vaqtda koʻpi bilan %1 ta oʻqish</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Bu diskka yozilishini kutayotgan maʼlumotlar yuklab olishni cheklamoqda.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Kiritish/chiqarish oqimlari:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Xesh hisoblash oqimlari:</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
-        <translation type="unfinished" />
+        <translation>Navbatdagi kiritish/chiqarish vazifalari:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Yozishni kutayotgan jami hajm:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Disk navbatlari</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disk</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Bajarilmoqda</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Navbatda</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Eng uzoq kutish</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Oʻqish tezligi</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Yozish tezligi</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Holat</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Tezliklar oxirgi 5 soniyadagi oʻrtacha qiymatlardir. Bir nechta diskka tegishli vazifalar har bir diskda koʻrsatiladi va jami hisobda faqat bir marta sanaladi.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Pirlar va kechikish</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Yozishni kutayotgan pirlar:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Oʻqishni kutayotgan pirlar:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Oʻrtacha kutish (oxirgi 5 soniya):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Pir soʻrovlarining kechikishi:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Disk statistikasi mavjud emas.</translation>
+    </message>
+</context>
+<context>
+    <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Umumiy koʻrinish</translation>
+    </message>
+    <message>
+        <source>Statistics</source>
+        <translation>Statistika</translation>
+    </message>
+    <message>
+        <source>User statistics</source>
+        <translation>Foydalanuvchi statistikasi</translation>
+    </message>
+    <message>
+        <source>Cache statistics</source>
+        <translation>Kesh statistikasi</translation>
+    </message>
+    <message>
+        <source>Read cache hits:</source>
+        <translation>Keshdan muvaffaqiyatli oʻqishlar:</translation>
+    </message>
+    <message>
+        <source>Average time in queue:</source>
+        <translation>Navbatdagi oʻrtacha kutish vaqti:</translation>
+    </message>
+    <message>
+        <source>Connected peers:</source>
+        <translation>Ulangan pirlar:</translation>
+    </message>
+    <message>
+        <source>All-time share ratio:</source>
+        <translation>Umumiy ulashish nisbati:</translation>
+    </message>
+    <message>
+        <source>All-time download:</source>
+        <translation>Jami yuklab olingan:</translation>
+    </message>
+    <message>
+        <source>Session waste:</source>
+        <translation>Seansda behuda sarflangan maʼlumotlar:</translation>
+    </message>
+    <message>
+        <source>All-time upload:</source>
+        <translation>Jami yuborilgan:</translation>
+    </message>
+    <message>
+        <source>Total buffer size:</source>
+        <translation>Buferlarning umumiy hajmi:</translation>
+    </message>
+    <message>
+        <source>Performance statistics</source>
+        <translation>Unumdorlik statistikasi</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Navbatdagi kiritish/chiqarish vazifalari:</translation>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation type="unfinished" />
+        <translation>Yozish keshining ortiqcha yuklanishi:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation type="unfinished" />
+        <translation>Oʻqish keshining ortiqcha yuklanishi:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
-        <translation type="unfinished" />
+        <translation>Navbatning umumiy hajmi:</translation>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Treker statistikasi</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Navbatdagi treker eʼlonlari:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Soʻrov kechikishi:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Pirdan soʻrov olinganidan soket orqali javob yuborilgunigacha oʻtgan vaqt</translation>
     </message>
 </context>
 <context>

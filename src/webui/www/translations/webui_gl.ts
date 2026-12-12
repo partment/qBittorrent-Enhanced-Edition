@@ -2967,7 +2967,242 @@ Usar «;» para dividir entradas múltiples. Pode usar o comodín «*».</transl
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disco %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (remoto)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Lectura %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Escritura %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Comprobación do hash %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Outras %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Ningunha</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Lectura</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Escritura</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Escritura diferida</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Comprobación do hash</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Outras</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Límite de escritura acadado</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Lendo e escribindo</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Escribindo</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Lendo</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Calculando o hash</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Ocupado</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Agardando</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Escrituras pendentes</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Inactivo</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Tarefas en curso e límite por disco, se o hai. As lecturas agrupadas ocupan unha soa praza.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Tempo de agarda da tarefa máis antiga da cola.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Datos recibidos aínda sen escribir, incluídos os bloques na caché.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>E/S de disco · %1 · Dispositivos: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (valor configurado: %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Compartidos</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (límite global acadado)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Detalles das tarefas</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Non hai discos activos</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Detalles das tarefas · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>En curso: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Na cola: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Tarefa que leva máis tempo en execución: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Tarefas simultáneas: ata %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Fíos de E/S compartidos</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Lecturas simultáneas para calcular o hash: ata %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>As escrituras pendentes neste disco limitan as descargas.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Fíos de E/S:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Fíos de cálculo do hash:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Tarefas de E/S na cola:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Total pendente de escritura:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Colas dos discos</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disco</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>En curso</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Na cola</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Agarda máxima</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Vel. de lectura</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Vel. de escritura</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Estado</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>As velocidades son medias dos últimos 5 segundos. As tarefas que abranguen varios discos amósanse en cada un deles e cóntanse unha soa vez no total.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Pares e latencia</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Pares á espera de escritura:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Pares á espera de lectura:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Agarda media (últimos 5 segundos):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Latencia das solicitudes dos pares:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>As estatísticas dos discos non están dispoñibles.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Resumo</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Estadísticas</translation>
@@ -3042,11 +3277,11 @@ Usar «;» para dividir entradas múltiples. Pode usar o comodín «*».</transl
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Latencia das solicitudes:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Tempo desde que se recibe unha solicitude dun par ata que se envía a resposta polo socket</translation>
     </message>
 </context>
 <context>

@@ -2963,7 +2963,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disc %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (la distanță)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Citire %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Scriere %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Verificare hash %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Altele %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Niciuna</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Citire</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Scriere</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Scriere din cache</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Verificare hash</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Altele</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Limită de scriere atinsă</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Citire și scriere</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Scriere</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Citire</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Calcul hash</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Ocupat</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>În așteptare</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Scrieri în așteptare</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Inactiv</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Sarcinile în curs și limita pe disc, dacă există. Citirile grupate ocupă un singur loc.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Timpul de așteptare al celei mai vechi sarcini din coadă.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Date primite, dar încă nescrise, inclusiv blocurile din cache.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>I/E pe disc · %1 · Dispozitive: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (valoare configurată: %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Partajate</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (limita globală atinsă)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Detalii sarcini</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Niciun disc activ</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Detalii sarcini · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>În curs: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>În coadă: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Sarcina care rulează de cel mai mult timp: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Sarcini simultane: cel mult %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Fire I/E partajate</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Citiri simultane pentru hash: cel mult %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Scrierile în așteptare pe acest disc limitează descărcările.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Fire de execuție I/E:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Fire pentru calculul hash:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Sarcini I/E în coadă:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Total de scris:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Cozi pe discuri</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disc</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>În curs</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>În coadă</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Așteptare maximă</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Viteză de citire</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Viteză de scriere</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Stare</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Vitezele sunt medii pe ultimele 5 secunde. Sarcinile care implică mai multe discuri apar pe fiecare disc și sunt numărate o singură dată în total.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Parteneri și latență</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Parteneri în așteptarea scrierii:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Parteneri în așteptarea citirii:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Așteptare medie (ultimele 5 secunde):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Latența cererilor partenerilor:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Statisticile discurilor nu sunt disponibile.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Prezentare generală</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistici</translation>
@@ -3030,19 +3265,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Statistici trackere</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Anunțuri către trackere în coadă:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Latența cererii:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Timpul dintre primirea unei cereri de la un partener și trimiterea răspunsului prin socket</translation>
     </message>
 </context>
 <context>

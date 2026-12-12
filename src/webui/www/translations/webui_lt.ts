@@ -2969,7 +2969,242 @@ pakaitos simbolį "*".</translation>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Diskas %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (nuotolinis)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Skaitymas %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Rašymas %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Maišos tikrinimas %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Kita %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Nėra</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Skaitymas</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Rašymas</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Rašymas iš podėlio</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Maišos tikrinimas</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Kita</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Pasiekta rašymo riba</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Skaitoma ir rašoma</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Rašoma</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Skaitoma</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Skaičiuojama maiša</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Užimtas</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Laukiama</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Laukia rašymo</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Neaktyvus</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Vykdomos užduotys ir disko riba, jei nustatyta. Sugrupuotos skaitymo užklausos užima vieną vietą.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Ilgiausiai eilėje laukiančios užduoties laukimo laikas.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Gauti, bet dar neįrašyti duomenys, įskaitant blokus podėlyje.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Disko įvestis ir išvestis · %1 · Įrenginiai: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (nustatyta %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Bendros</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (pasiekta bendra riba)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Užduočių informacija</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Nėra aktyvių diskų</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Užduočių informacija · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Vykdoma: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Eilėje: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Ilgiausiai vykdoma užduotis: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Vienu metu vykdomų užduočių: iki %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Bendros įvesties ir išvesties gijos</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Vienalaikių skaitymų maišai tikrinti: iki %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Šiame diske rašymo laukiantys duomenys riboja atsisiuntimą.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Įvesties ir išvesties gijos:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Maišos skaičiavimo gijos:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Įvesties ir išvesties užduotys eilėje:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Iš viso laukia rašymo:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Diskų eilės</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Diskas</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Vykdoma</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Eilėje</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Ilgiausias laukimas</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Skaitymo sparta</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Rašymo sparta</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Būsena</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Rodoma vidutinė pastarųjų 5 sekundžių sparta. Keliuose diskuose vykdomos užduotys rodomos prie kiekvieno disko, bet į bendrą skaičių įtraukiamos tik kartą.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Lygiarangiai ir delsa</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Rašymo laukiantys lygiarangiai:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Skaitymo laukiantys lygiarangiai:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Vidutinis laukimas (pastarosios 5 s):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Lygiarangių užklausų delsa:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Diskų statistika nepasiekiama.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Apžvalga</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistika</translation>
@@ -3036,19 +3271,19 @@ pakaitos simbolį "*".</translation>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Seklių statistika</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Eilėje esantys pranešimai sekliams:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Užklausos delsa:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Laikas nuo lygiarangio užklausos gavimo iki atsakymo išsiuntimo per lizdą</translation>
     </message>
 </context>
 <context>

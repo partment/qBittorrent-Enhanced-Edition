@@ -2987,86 +2987,321 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Diskur %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (fjartengdur)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Lestur %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Skrifun %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Prófun tætigildis %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Annað %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Engin</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Lestur</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Skrifun</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Skrifun úr skyndiminni</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Prófun tætigildis</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Annað</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Skrifmörkum náð</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Les og skrifar</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Skrifar</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Les</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Reiknar tætigildi</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Upptekinn</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Bíður</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Skrifanir í bið</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Óvirkur</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Virk verk og hámark á disk, ef það er tilgreint. Sameinaðar lestrarbeiðnir taka eitt pláss.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Biðtími elsta verksins í biðröðinni.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Móttekin gögn sem enn á eftir að skrifa, þar á meðal blokkir í skyndiminni.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Inntak/úttak disks · %1 · Tæki: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (stillt á %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Sameiginlegir</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (heildarmörkum náð)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Upplýsingar um verk</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Engir virkir diskar</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Upplýsingar um verk · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Í gangi: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Í biðröð: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Verk sem hefur keyrt lengst: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Samtímis verk: að hámarki %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Sameiginlegir inn-/úttaksþræðir</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Samtímis lestur fyrir tætigildi: að hámarki %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Skrifanir í bið á þessum diski takmarka niðurhal.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Inn-/úttaksþræðir:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Þræðir fyrir tætigildi:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Inn-/úttaksverk í bið:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Samtals óskrifað:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Biðraðir diska</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Diskur</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Í gangi</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Í biðröð</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Lengsta bið</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Leshraði</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Skrifhraði</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Staða</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Hraðinn er meðaltal síðustu 5 sekúndna. Verk sem ná yfir marga diska birtast á hverjum diski en telja aðeins einu sinni í heildinni.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Jafningjar og töf</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Jafningjar sem bíða eftir skrifun:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Jafningjar sem bíða eftir lestri:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Meðalbið (síðustu 5 sekúndur):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Töf á beiðnum jafningja:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Tölfræði diska er ekki tiltæk.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Yfirlit</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Tölfræði</translation>
     </message>
     <message>
         <source>User statistics</source>
-        <translation type="unfinished" />
+        <translation>Tölfræði notanda</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation type="unfinished" />
+        <translation>Tölfræði skyndiminnis</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation type="unfinished" />
+        <translation>Lestur úr skyndiminni:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
-        <translation type="unfinished" />
+        <translation>Meðalbið í biðröð:</translation>
     </message>
     <message>
         <source>Connected peers:</source>
-        <translation type="unfinished" />
+        <translation>Tengdir jafningjar:</translation>
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation type="unfinished" />
+        <translation>Heildarhlutfall deilingar:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation type="unfinished" />
+        <translation>Alls sótt:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation type="unfinished" />
+        <translation>Sóun í setu:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation type="unfinished" />
+        <translation>Alls sent:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
-        <translation type="unfinished" />
+        <translation>Heildarstærð biðminnis:</translation>
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation type="unfinished" />
+        <translation>Afkastatölfræði</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
-        <translation type="unfinished" />
+        <translation>Inn-/úttaksverk í bið:</translation>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation type="unfinished" />
+        <translation>Ofálag á skrifskyndiminni:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation type="unfinished" />
+        <translation>Ofálag á lesskyndiminni:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
-        <translation type="unfinished" />
+        <translation>Heildarstærð biðraðar:</translation>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Tölfræði rekjara</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Tilkynningar til rekjara í biðröð:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Töf á beiðni:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Tíminn frá því að beiðni berst frá jafningja þar til svar er sent um sökkulinn</translation>
     </message>
 </context>
 <context>

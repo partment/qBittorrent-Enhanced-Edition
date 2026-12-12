@@ -2967,7 +2967,242 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disk %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (uzaq)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Oxuma %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Yazma %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Heş yoxlaması %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Digər %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Yoxdur</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Oxuma</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Yazma</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Keşdən yazma</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Heş yoxlaması</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Digər</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Yazma həddinə çatılıb</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Oxunur və yazılır</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Yazılır</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Oxunur</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Heş hesablanır</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Məşğul</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Gözləyir</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Yazılmanı gözləyir</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Boşda</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>İcra olunan tapşırıqlar və varsa, hər disk üçün hədd. Qruplaşdırılmış oxumalar bir yer tutur.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Növbədə ən çox gözləyən tapşırığın gözləmə müddəti.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Keşdəki bloklar daxil olmaqla, qəbul edilmiş, lakin hələ yazılmamış məlumatlar.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Diskin giriş-çıxışı · %1 · Qurğular: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (təyin edilib: %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Ortaq</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (ümumi həddə çatılıb)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Tapşırıq təfərrüatları</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Aktiv disk yoxdur</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Tapşırıq təfərrüatları · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>İcrada: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Növbədə: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Ən uzun müddət icra olunan tapşırıq: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Eyni vaxtda ən çox %1 tapşırıq</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Ortaq giriş-çıxış axınları</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Heş üçün eyni vaxtda ən çox %1 oxuma</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Bu diskə yazılmağı gözləyən məlumatlar endirmələri məhdudlaşdırır.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Giriş-çıxış axınları:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Heş hesablama axınları:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Növbədəki giriş-çıxış tapşırıqları:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Yazılmağı gözləyən ümumi həcm:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Disk növbələri</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disk</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>İcrada</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Növbədə</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Ən uzun gözləmə</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Oxuma sürəti</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Yazma sürəti</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Vəziyyət</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Sürətlər son 5 saniyənin orta göstəriciləridir. Bir neçə diski əhatə edən tapşırıqlar hər diskdə göstərilir və cəmdə yalnız bir dəfə sayılır.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Tərəfdaşlar və gecikmə</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Yazmağı gözləyən tərəfdaşlar:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Oxumağı gözləyən tərəfdaşlar:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Orta gözləmə (son 5 saniyə):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Tərəfdaş sorğularının gecikməsi:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Disk statistikası əlçatan deyil.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>İcmal</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistikalar</translation>
@@ -3014,7 +3249,7 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation>Məhsuldarlığı</translation>
+        <translation>Məhsuldarlıq statistikası</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3034,19 +3269,19 @@ serveri tərəfindən istifadə olunan domen adını göstərməlisiniz.
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Treker statistikası</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Növbədəki treker elanları:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Sorğunun gecikməsi:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Tərəfdaşdan sorğunun alınması ilə cavabın soketə göndərilməsi arasında keçən vaxt</translation>
     </message>
 </context>
 <context>

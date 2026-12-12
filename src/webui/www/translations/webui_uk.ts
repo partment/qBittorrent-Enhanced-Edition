@@ -2968,7 +2968,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Диск %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (віддалений)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Читання %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Запис %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Перевірка хешу %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Інші %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Немає</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Читання</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Запис</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Запис із кешу</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Перевірка хешу</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Інші</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Досягнуто ліміту запису</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Читання й запис</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Запис</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Читання</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Хешування</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Зайнятий</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Очікування</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Очікує запису</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Простій</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Поточні завдання та ліміт для диска, якщо його задано. Група запитів читання займає одне місце.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Час очікування найстарішого завдання в черзі.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Отримані, але ще не записані дані, зокрема блоки в кеші.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Введення й виведення на диску · %1 · Пристрої: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (задано %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Спільні</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (досягнуто загального ліміту)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Відомості про завдання</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Немає активних дисків</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Відомості про завдання · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Виконується: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>У черзі: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Найдовше виконується: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Одночасних завдань: до %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Спільні потоки введення й виведення</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Одночасних читань для перевірки хешу: до %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Черга запису на цей диск обмежує завантаження.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Потоки введення й виведення:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Потоки хешування:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Завдання введення й виведення в черзі:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Усього очікує запису:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Черги дисків</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Диск</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Виконується</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>У черзі</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Макс. очікування</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Швидкість читання</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Швидкість запису</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Стан</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Швидкості усереднено за останні 5 секунд. Завдання, що охоплюють кілька дисків, показано на кожному з них, а в підсумку враховано лише раз.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Піри й затримка</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Піри, що очікують запису:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Піри, що очікують читання:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Середнє очікування (останні 5 с):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Затримка запитів пірів:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Статистика дисків недоступна.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Огляд</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Статистика</translation>
@@ -3043,11 +3278,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Затримка запиту:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Час від отримання запиту від піра до надсилання відповіді через сокет</translation>
     </message>
 </context>
 <context>

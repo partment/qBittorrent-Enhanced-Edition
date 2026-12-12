@@ -2963,86 +2963,321 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Диск %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (алсын)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Унших %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Бичих %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Хэш шалгах %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Бусад %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Байхгүй</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Унших</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Бичих</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Кэшээс бичих</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Хэш шалгах</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Бусад</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Бичих хязгаарт хүрсэн</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Уншиж, бичиж байна</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Бичиж байна</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Уншиж байна</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Хэш тооцоолж байна</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Завгүй</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Хүлээж байна</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Бичихээр хүлээгдэж буй</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Сул</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Гүйцэтгэж буй ажлууд болон диск тус бүрийн хязгаар, хэрэв тохируулсан бол. Бүлэглэсэн унших хүсэлтүүд нэг байр эзэлнэ.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Дараалалд хамгийн удаан хүлээж буй ажлын хүлээсэн хугацаа.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Кэш дэх блокуудыг оролцуулан хүлээн авсан боловч бичиж амжаагүй өгөгдөл.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Дискийн оролт/гаралт · %1 · Төхөөрөмж: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (тохиргоо %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Дундын</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (нийт хязгаарт хүрсэн)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Ажлын дэлгэрэнгүй</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Идэвхтэй диск алга</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Ажлын дэлгэрэнгүй · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Ажиллаж буй: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Дараалалд: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Хамгийн удаан ажиллаж буй ажил: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Зэрэг гүйцэтгэх ажлын дээд тоо: %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Оролт/гаралтын дундын урсгалууд</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Хэш тооцоолоход зэрэг унших дээд тоо: %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Энэ дискэнд бичихээр хүлээгдэж буй өгөгдөл таталтыг хязгаарлаж байна.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Оролт/гаралтын урсгал:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Хэш тооцоолох урсгал:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Дараалал дахь оролт/гаралтын ажил:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Нийт бичихээр хүлээгдэж буй өгөгдөл:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Дискийн дараалал</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Диск</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Ажиллаж буй</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Дараалалд</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Хамгийн урт хүлээлт</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Унших хурд</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Бичих хурд</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Төлөв</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Хурдыг сүүлийн 5 секундийн дунджаар харуулна. Олон диск хамарсан ажил диск тус бүрд харагдах боловч нийт дүнд нэг л удаа тооцогдоно.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Холбогчид ба саатал</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Бичихийг хүлээж буй холбогчид:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Уншихыг хүлээж буй холбогчид:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Дундаж хүлээлт (сүүлийн 5 сек):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Холбогчийн хүсэлтийн саатал:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Дискийн статистик мэдээлэл боломжгүй байна.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Тойм</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Үзүүлэлтүүд</translation>
     </message>
     <message>
         <source>User statistics</source>
-        <translation type="unfinished" />
+        <translation>Хэрэглэгчийн статистик</translation>
     </message>
     <message>
         <source>Cache statistics</source>
-        <translation type="unfinished" />
+        <translation>Кэшийн статистик</translation>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation type="unfinished" />
+        <translation>Кэшээс амжилттай уншсан:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
-        <translation type="unfinished" />
+        <translation>Дараалалд хүлээх дундаж хугацаа:</translation>
     </message>
     <message>
         <source>Connected peers:</source>
-        <translation type="unfinished" />
+        <translation>Холбогдсон хэрэглэгчид:</translation>
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation type="unfinished" />
+        <translation>Хуваалцсан нийт харьцаа:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation type="unfinished" />
+        <translation>Нийт татсан:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation type="unfinished" />
+        <translation>Энэ удаа үрэгдсэн өгөгдөл:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation type="unfinished" />
+        <translation>Нийт илгээсэн:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
-        <translation type="unfinished" />
+        <translation>Буферийн нийт хэмжээ:</translation>
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation type="unfinished" />
+        <translation>Гүйцэтгэлийн статистик</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
-        <translation type="unfinished" />
+        <translation>Дараалал дахь оролт/гаралтын ажил:</translation>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation type="unfinished" />
+        <translation>Бичих кэшийн хэт ачаалал:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation type="unfinished" />
+        <translation>Унших кэшийн хэт ачаалал:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
-        <translation type="unfinished" />
+        <translation>Дарааллын нийт хэмжээ:</translation>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Трекерийн статистик</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Дараалал дахь трекерийн мэдэгдэл:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Хүсэлтийн саатал:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Холбогчийн хүсэлтийг хүлээн авснаас сокетоор хариу илгээх хүртэлх хугацаа</translation>
     </message>
 </context>
 <context>

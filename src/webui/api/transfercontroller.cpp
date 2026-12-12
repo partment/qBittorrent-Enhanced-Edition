@@ -28,9 +28,11 @@
 
 #include "transfercontroller.h"
 
+#include <QJsonArray>
 #include <QJsonObject>
 #include <QList>
 
+#include "base/bittorrent/cachestatus.h"
 #include "base/bittorrent/peeraddress.h"
 #include "base/bittorrent/peerinfo.h"
 #include "base/bittorrent/session.h"
@@ -111,6 +113,66 @@ void TransferController::setUploadLimitAction()
 
     setResult(QString());
 }
+// The statistics window requests this snapshot only while open. Keep the
+// per-device data out of the periodic torrent list synchronization.
+void TransferController::diskIOStatsAction()
+{
+    const auto *session = BitTorrent::Session::instance();
+    const auto &stats = session->cacheStatus().diskIO;
+    if (stats.backend.isEmpty())
+    {
+        setResult(QJsonObject());
+        return;
+    }
+
+    const auto jobs = [](const BitTorrent::DiskIOStats::Jobs &counts)
+    {
+        return QJsonObject {
+            {u"reads"_s, counts.reads}, {u"writes"_s, counts.writes},
+            {u"hashes"_s, counts.hashes}, {u"other"_s, counts.other}
+        };
+    };
+    QJsonArray devices;
+    for (const auto &device : stats.devices)
+    {
+        devices.append(QJsonObject {
+            {u"id"_s, device.id},
+            {u"name"_s, device.name},
+            {u"type"_s, device.type},
+            {u"running"_s, jobs(device.running)},
+            {u"queued"_s, jobs(device.queued)},
+            {u"concurrency_limit"_s, device.concurrencyLimit},
+            {u"hash_limit"_s, device.hashLimit},
+            {u"oldest_queued_us"_s, device.oldestQueuedUs},
+            {u"oldest_running_us"_s, device.oldestRunningUs},
+            {u"oldest_running_kind"_s, device.oldestRunningKind},
+            {u"pending_write_bytes"_s, device.pendingWriteBytes},
+            {u"write_limited"_s, device.writeLimited},
+            {u"read_rate"_s, device.readRate},
+            {u"write_rate"_s, device.writeRate}
+        });
+    }
+    const auto &status = session->status();
+    setResult(QJsonObject {
+        {u"backend"_s, stats.backend},
+        {u"io_busy"_s, stats.ioBusy},
+        {u"io_limit"_s, stats.ioLimit},
+        {u"io_configured"_s, stats.ioConfigured},
+        {u"hash_busy"_s, stats.hashBusy},
+        {u"hash_limit"_s, stats.hashLimit},
+        {u"queued_jobs"_s, stats.queuedJobs},
+        {u"pending_write_bytes"_s, stats.pendingWriteBytes},
+        {u"write_limit_bytes"_s, stats.writeLimitBytes},
+        {u"write_limited"_s, stats.writeLimited},
+        {u"average_queue_time_us"_s, stats.averageQueueTimeUs},
+        {u"peers_waiting_read"_s, status.diskReadQueue},
+        {u"peers_waiting_write"_s, status.diskWriteQueue},
+        {u"peers"_s, status.peersCount},
+        {u"request_latency_us"_s, session->cacheStatus().requestLatency},
+        {u"devices"_s, devices}
+    });
+}
+
 
 void TransferController::setDownloadLimitAction()
 {

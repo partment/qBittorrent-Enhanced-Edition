@@ -2963,7 +2963,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Ketas %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (kaugketas)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Lugemine %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Kirjutamine %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Räsi kontroll %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Muu %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Puuduvad</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Lugemine</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Kirjutamine</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Tagasikirjutus</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Räsi kontroll</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Muu</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Kirjutuspiir käes</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Loeb ja kirjutab</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Kirjutab</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Loeb</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Arvutab räsi</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Hõivatud</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Ootab</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Ootel kirjutused</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Jõude</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Aktiivsed tööd ja kettapõhine piirang, kui see on seatud. Koondatud lugemised võtavad ühe koha.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Järjekorras kõige kauem oodanud töö ooteaeg.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Vastu võetud, kuid veel kirjutamata andmed, sealhulgas puhvris olevad plokid.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Ketta I/O · %1 · Seadmed: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (seadistatud %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Ühised</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (üldpiir käes)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Töö üksikasjad</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Aktiivseid kettaid pole</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Töö üksikasjad · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Töös: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Järjekorras: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Kõige kauem töös: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Samaaegseid töid kuni %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Ühised I/O-lõimed</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Samaaegseid lugemisi räsi jaoks kuni %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Selle ketta ootel kirjutused piiravad allalaadimist.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>I/O-lõimed:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Räsiarvutuse lõimed:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>I/O-töid järjekorras:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Kirjutamise ootel kokku:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Kettajärjekorrad</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Ketas</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Töös</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Järjekorras</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Pikim ooteaeg</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Lugemiskiirus</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Kirjutuskiirus</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Olek</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Kiirused on viimase 5 sekundi keskmised. Mitut ketast hõlmav töö kuvatakse iga ketta juures ja läheb kokkuvõttes arvesse üks kord.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Partnerid ja viivitus</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Kirjutamist ootavad partnerid:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Lugemist ootavad partnerid:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Keskmine ooteaeg (viimased 5 s):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Partnerite päringute viivitus:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Kettastatistika pole saadaval.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Ülevaade</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistika</translation>
@@ -2990,19 +3225,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation type="unfinished" />
+        <translation>Üldine jagamissuhe:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation type="unfinished" />
+        <translation>Kokku alla laaditud:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation type="unfinished" />
+        <translation>Seansi raisatud andmed:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation type="unfinished" />
+        <translation>Kokku üles laaditud:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3026,23 +3261,23 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Total queued size:</source>
-        <translation type="unfinished" />
+        <translation>Järjekorras olevate andmete kogumaht:</translation>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Jälitajate statistika</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Jälitajate teated järjekorras:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Päringu viivitus:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Aeg partneri päringu saamisest vastuse saatmiseni sokli kaudu</translation>
     </message>
 </context>
 <context>

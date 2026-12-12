@@ -2968,7 +2968,242 @@ Użyj ';' do rozdzielania wielu wpisów. Można użyć wieloznacznika '*'.</tran
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Dysk %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (zdalny)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Odczyt %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Zapis %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Sprawdzanie skrótu %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Inne %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Brak</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Odczyt</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Zapis</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Zapis z pamięci podręcznej</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Sprawdzanie skrótu</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Inne</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Osiągnięto limit zapisu</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Odczyt i zapis</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Zapis</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Odczyt</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Obliczanie skrótu</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Zajęty</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Oczekiwanie</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Do zapisania</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Bezczynny</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Bieżące zadania i ewentualny limit dla dysku. Zgrupowane odczyty zajmują jedno miejsce.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Czas oczekiwania najstarszego zadania w kolejce.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Odebrane, jeszcze niezapisane dane wraz z blokami w pamięci podręcznej.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Dyskowe we/wy · %1 · Urządzenia: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (ustawiono %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Wspólne</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (osiągnięto limit globalny)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Szczegóły zadań</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Brak aktywnych dysków</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Szczegóły zadań · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>W toku: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>W kolejce: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Najdłużej wykonywane zadanie: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Jednoczesne zadania: maks. %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Wspólne wątki we/wy</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Jednoczesne odczyty do obliczania skrótów: maks. %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Dane oczekujące na zapis na tym dysku ograniczają pobieranie.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Wątki we/wy:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Wątki obliczania skrótów:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Zadania we/wy w kolejce:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Łącznie do zapisania:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Kolejki dysków</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Dysk</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>W toku</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>W kolejce</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Najdłuższe oczekiwanie</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Prędkość odczytu</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Prędkość zapisu</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Stan</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Prędkości są uśrednione z ostatnich 5 sekund. Zadania obejmujące kilka dysków są widoczne na każdym z nich, a w sumie liczone tylko raz.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Partnerzy i opóźnienia</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Partnerzy oczekujący na zapis:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Partnerzy oczekujący na odczyt:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Średni czas oczekiwania (ostatnie 5 s):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Opóźnienie żądań partnerów:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Statystyki dysków są niedostępne.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Przegląd</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statystyki</translation>

@@ -2968,7 +2968,242 @@ Använd ”;” för att avgränsa flera poster. Jokertecknet ”*” kan använ
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disk %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (fjärransluten)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Läsning %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Skrivning %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Hashkontroll %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Övriga %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Inga</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Läsning</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Skrivning</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Återskrivning</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Hashkontroll</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Övriga</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Skrivgräns nådd</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Läser och skriver</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Skriver</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Läser</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Beräknar hash</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Upptagen</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Väntar</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Väntande skrivningar</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Inaktiv</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Pågående jobb och eventuell gräns per disk. Grupperade läsningar tar bara en plats.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Väntetid för det äldsta jobbet i kön.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Mottagna data som ännu inte skrivits, inklusive block i cachen.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Disk-I/O · %1 · Enheter: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (inställt på %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Delade</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (global gräns nådd)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Jobbinformation</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Inga aktiva diskar</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Jobbinformation · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Pågår: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>I kö: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Jobb som körts längst: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Samtidiga jobb: högst %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Delade I/O-trådar</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Samtidiga läsningar för hashkontroll: högst %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Väntande skrivningar på den här disken begränsar hämtningarna.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>I/O-trådar:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Trådar för hashberäkning:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>I/O-jobb i kö:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Väntande skrivningar totalt:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Diskköer</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disk</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Pågår</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>I kö</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Längsta väntetid</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Läshastighet</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Skrivhastighet</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Status</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Hastigheterna är medelvärden för de senaste 5 sekunderna. Jobb som omfattar flera diskar visas på varje disk och räknas bara en gång i summan.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Jämlikar och fördröjning</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Jämlikar som väntar på skrivning:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Jämlikar som väntar på läsning:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Medelväntetid (senaste 5 sekunderna):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Fördröjning för förfrågningar från jämlikar:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Diskstatistik är inte tillgänglig.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Översikt</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistik</translation>

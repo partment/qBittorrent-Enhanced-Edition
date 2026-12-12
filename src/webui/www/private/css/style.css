@@ -807,16 +807,73 @@ td.statusBarSeparator {
         border-radius: 6px;
         margin-bottom: 6px;
         padding: 6px 10px;
+    }
 
-        & .statisticsValue {
-            text-align: right;
-        }
+    & .statisticsValue, & #diskTable td:not(:first-child, :last-child) {
+        direction: ltr;
+        text-align: right;
     }
 
     & h3 {
         color: var(--color-text-default);
         margin-bottom: 1px;
         padding: 2px;
+    }
+
+    & #statisticsTabs {
+        margin-bottom: 6px;
+    }
+
+    & button[aria-pressed="true"] {
+        border-bottom: 2px solid var(--color-border-blue);
+        font-weight: bold;
+    }
+
+    & .diskTableContainer {
+        overflow-x: auto;
+    }
+
+    & .diskSummary, & #diskTable {
+        width: 100%;
+        font-variant-numeric: tabular-nums;
+
+        & td, & th {
+            padding: 4px 6px;
+        }
+    }
+
+    & #diskTable {
+        border-spacing: 0;
+        text-align: right;
+        white-space: nowrap;
+
+        & :is(td, th):is(:first-child, :last-child) {
+            text-align: start;
+        }
+
+        & tbody tr {
+            cursor: pointer;
+        }
+
+        & tr.selected {
+            background-color: var(--color-background-blue);
+            color: var(--color-text-white);
+        }
+
+        & button {
+            background: none;
+            border: 0;
+            color: inherit;
+            font: inherit;
+            cursor: pointer;
+        }
+    }
+
+    & #diskDetails {
+        background-color: var(--color-background-default);
+        padding: 8px 12px;
+        border-radius: 6px;
+        white-space: pre-line;
     }
 }
 

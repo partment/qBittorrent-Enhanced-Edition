@@ -2968,7 +2968,242 @@ Sử dụng ';' để chia nhiều mục nhập. Có thể sử dụng ký tự 
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Ổ đĩa %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (từ xa)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Đọc %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Ghi %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Kiểm tra mã băm %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Khác %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Không có</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Đọc</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Ghi</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Ghi từ bộ nhớ đệm</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Kiểm tra mã băm</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Khác</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Đã đạt giới hạn ghi</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Đang đọc và ghi</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Đang ghi</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Đang đọc</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Đang tính mã băm</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Bận</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Đang chờ</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Chờ ghi</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Rảnh</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Các tác vụ đang chạy và giới hạn cho từng ổ đĩa, nếu có. Các yêu cầu đọc gộp chung chỉ chiếm một chỗ.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Thời gian chờ của tác vụ đã ở trong hàng đợi lâu nhất.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Dữ liệu đã nhận nhưng chưa ghi, kể cả các khối trong bộ nhớ đệm.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>I/O ổ đĩa · %1 · Thiết bị: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (đã đặt %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Dùng chung</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (đã đạt giới hạn chung)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Chi tiết tác vụ</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Không có ổ đĩa đang hoạt động</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Chi tiết tác vụ · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Đang chạy: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Trong hàng đợi: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Tác vụ chạy lâu nhất: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Tối đa %1 tác vụ đồng thời</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Luồng I/O dùng chung</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Tối đa %1 lượt đọc đồng thời để kiểm tra mã băm</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Dữ liệu đang chờ ghi trên ổ đĩa này làm hạn chế tốc độ tải xuống.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Luồng I/O:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Luồng tính mã băm:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Tác vụ I/O trong hàng đợi:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Tổng dữ liệu chờ ghi:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Hàng đợi theo ổ đĩa</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Ổ đĩa</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Đang chạy</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Trong hàng đợi</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Chờ lâu nhất</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Tốc độ đọc</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Tốc độ ghi</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Trạng thái</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Tốc độ là giá trị trung bình trong 5 giây qua. Tác vụ trên nhiều ổ đĩa xuất hiện ở từng ổ nhưng chỉ được tính một lần trong tổng số.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Máy ngang hàng và độ trễ</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Máy ngang hàng chờ ghi:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Máy ngang hàng chờ đọc:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Thời gian chờ trung bình (5 giây qua):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Độ trễ yêu cầu của máy ngang hàng:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Không có số liệu thống kê ổ đĩa.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Tổng quan</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Thống kê</translation>

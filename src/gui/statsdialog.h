@@ -32,6 +32,9 @@
 
 #include "base/settingvalue.h"
 
+class DiskIOStatsWidget;
+class QTabWidget;
+
 namespace Ui
 {
     class StatsDialog;
@@ -51,5 +54,7 @@ private slots:
 
 private:
     Ui::StatsDialog *m_ui = nullptr;
+    QTabWidget *m_tabs = nullptr;
+    DiskIOStatsWidget *m_diskStats = nullptr;
     SettingValue<QSize> m_storeDialogSize;
 };

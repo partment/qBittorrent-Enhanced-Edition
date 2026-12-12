@@ -2963,7 +2963,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disko %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (fora)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Legado %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Skribado %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Kontrolo de haketo %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Aliaj %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Neniu</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Legado</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Skribado</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Reskribo el kaŝmemoro</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Kontrolo de haketo</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Aliaj</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Skriblimo atingita</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Legado kaj skribado</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Skribado</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Legado</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Kalkulado de haketo</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Okupita</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Atendanta</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Atendantaj skriboj</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Neaktiva</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Aktualaj taskoj kaj limo por ĉiu disko, se difinita. Grupigitaj legoj okupas unu lokon.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Atendodaŭro de la plej malnova tasko en la atendovico.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Ricevitaj sed ankoraŭ ne skribitaj datumoj, inkluzive de blokoj en kaŝmemoro.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Diska en/eligo · %1 · Aparatoj: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (agordita valoro: %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Komunaj</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (ĝenerala limo atingita)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Detaloj de taskoj</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Neniu aktiva disko</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Detaloj de taskoj · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Rulataj: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Envicigitaj: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Plej longe rulata tasko: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Samtempaj taskoj: maksimume %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Komunaj en/eligaj fadenoj</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Samtempaj legoj por haketado: maksimume %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Atendantaj skriboj sur ĉi tiu disko limigas elŝutojn.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>En/eligaj fadenoj:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Fadenoj por haketado:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Envicigitaj en/eligaj taskoj:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Sumo de atendaj skriboj:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Diskaj atendovicoj</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disko</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Rulataj</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Envicigitaj</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Plej longa atendo</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Legrapido</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Skribrapido</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Stato</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>La rapidoj estas mezumoj de la lastaj 5 sekundoj. Taskoj uzantaj plurajn diskojn aperas ĉe ĉiu disko kaj kalkuliĝas nur unufoje en la sumo.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Samranguloj kaj prokrasto</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Samranguloj atendantaj skribon:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Samranguloj atendantaj legon:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Meza atendo (lastaj 5 sekundoj):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Prokrasto de samrangulaj petoj:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Diskaj statistikoj ne disponeblas.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Superrigardo</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistikoj</translation>
@@ -2978,15 +3213,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation type="unfinished" />
+        <translation>Sukcesaj legoj el kaŝmemoro:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
-        <translation type="unfinished" />
+        <translation>Meza atendotempo en la vico:</translation>
     </message>
     <message>
         <source>Connected peers:</source>
-        <translation type="unfinished" />
+        <translation>Konektitaj samranguloj:</translation>
     </message>
     <message>
         <source>All-time share ratio:</source>
@@ -2994,23 +3229,23 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation type="unfinished" />
+        <translation>Entute elŝutita:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation type="unfinished" />
+        <translation>Malŝparitaj datumoj en la seanco:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation type="unfinished" />
+        <translation>Entute alŝutita:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
-        <translation type="unfinished" />
+        <translation>Tuta bufrogrando:</translation>
     </message>
     <message>
         <source>Performance statistics</source>
-        <translation type="unfinished" />
+        <translation>Statistikoj pri rendimento</translation>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
@@ -3018,11 +3253,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation type="unfinished" />
+        <translation>Troŝarĝo de skriba kaŝmemoro:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation type="unfinished" />
+        <translation>Troŝarĝo de lega kaŝmemoro:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
@@ -3030,19 +3265,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Statistikoj pri spuriloj</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Envicigitaj anoncoj al spuriloj:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Prokrasto de petoj:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>La tempo de la ricevo de peto de samrangulo ĝis la sendo de la respondo tra la konektilo</translation>
     </message>
 </context>
 <context>

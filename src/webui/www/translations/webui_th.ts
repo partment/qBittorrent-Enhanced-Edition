@@ -2963,7 +2963,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>ดิสก์ %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (ระยะไกล)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>อ่าน %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>เขียน %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>ตรวจสอบแฮช %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>อื่น ๆ %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>ไม่มี</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>อ่าน</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>เขียน</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>เขียนกลับ</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>ตรวจสอบแฮช</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>อื่น ๆ</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>ถึงขีดจำกัดการเขียน</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>กำลังอ่านและเขียน</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>กำลังเขียน</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>กำลังอ่าน</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>กำลังคำนวณแฮช</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>ไม่ว่าง</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>กำลังรอ</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>รอเขียน</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>ว่าง</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>งานที่กำลังทำและขีดจำกัดของแต่ละดิสก์ ถ้ามี การอ่านที่รวมเป็นชุดใช้เพียงหนึ่งช่อง</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>เวลาที่งานซึ่งรอนานที่สุดในคิวใช้ไปในการรอ</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>ข้อมูลที่ได้รับแต่ยังไม่ได้เขียน รวมถึงบล็อกในแคช</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>I/O ของดิสก์ · %1 · อุปกรณ์: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (กำหนดไว้ %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>ใช้ร่วมกัน</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (ถึงขีดจำกัดรวม)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>รายละเอียดงาน</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>ไม่มีดิสก์ที่ใช้งานอยู่</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>รายละเอียดงาน · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>กำลังทำงาน: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>ในคิว: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>งานที่ทำมานานที่สุด: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>ทำงานพร้อมกันได้สูงสุด %1 งาน</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>เธรด I/O ที่ใช้ร่วมกัน</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>อ่านเพื่อตรวจสอบแฮชพร้อมกันได้สูงสุด %1 งาน</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>ข้อมูลที่รอเขียนลงดิสก์นี้กำลังจำกัดการดาวน์โหลด</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>เธรด I/O:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>เธรดคำนวณแฮช:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>งาน I/O ในคิว:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>ข้อมูลรอเขียนทั้งหมด:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>คิวของดิสก์</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>ดิสก์</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>กำลังทำงาน</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>ในคิว</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>รอนานที่สุด</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>ความเร็วในการอ่าน</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>ความเร็วในการเขียน</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>สถานะ</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>ความเร็วเป็นค่าเฉลี่ยในช่วง 5 วินาทีล่าสุด งานที่ใช้หลายดิสก์จะแสดงในแต่ละดิสก์ แต่นับเพียงครั้งเดียวในยอดรวม</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>เพียร์และเวลาแฝง</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>เพียร์ที่รอเขียน:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>เพียร์ที่รออ่าน:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>เวลารอเฉลี่ย (5 วินาทีล่าสุด):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>เวลาแฝงของคำขอจากเพียร์:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>ไม่มีสถิติดิสก์ให้แสดง</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>ภาพรวม</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>สถิติ</translation>
@@ -2978,7 +3213,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation type="unfinished" />
+        <translation>อัตราการอ่านที่พบในแคช:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
@@ -2990,7 +3225,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation type="unfinished" />
+        <translation>อัตราส่วนการแบ่งปันทั้งหมด:</translation>
     </message>
     <message>
         <source>All-time download:</source>
@@ -3018,11 +3253,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation type="unfinished" />
+        <translation>ภาระเกินของแคชเขียน:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation type="unfinished" />
+        <translation>ภาระเกินของแคชอ่าน:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
@@ -3030,19 +3265,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>สถิติแทร็กเกอร์</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>การประกาศไปยังแทร็กเกอร์ในคิว:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>เวลาแฝงของคำขอ:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>เวลาตั้งแต่รับคำขอจากเพียร์จนถึงส่งคำตอบผ่านซ็อกเก็ต</translation>
     </message>
 </context>
 <context>

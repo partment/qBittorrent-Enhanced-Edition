@@ -481,8 +481,8 @@ const initializeWindows = () => {
             contentURL: "views/statistics.html?v=${CACHEID}",
             maximizable: false,
             padding: 10,
-            width: loadWindowWidth(id, 285),
-            height: loadWindowHeight(id, 415),
+            width: loadWindowWidth(id, window.qBittorrent.Statistics.hasDiskStats() ? 840 : 285),
+            height: loadWindowHeight(id, window.qBittorrent.Statistics.hasDiskStats() ? 510 : 415),
             onResize: window.qBittorrent.Misc.createDebounceHandler(500, (e) => {
                 saveWindowSize(id);
             }),

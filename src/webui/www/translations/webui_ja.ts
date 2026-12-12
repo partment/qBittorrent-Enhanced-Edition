@@ -2967,7 +2967,242 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>ディスク %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1（リモート）</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>読み込み %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>書き込み %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>ハッシュチェック %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>その他 %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>なし</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>読み込み</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>書き込み</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>書き戻し</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>ハッシュチェック</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>その他</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>書き込み待ち上限に到達</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>読み書き中</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>書き込み中</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>読み込み中</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>ハッシュ計算中</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>処理中</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>待機中</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>書き込み待ち</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>アイドル</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>実行中のジョブ数とディスクごとの上限（設定時）。まとめて読み込む場合は同時実行枠を 1 つ使います。</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>キュー内で最も長く待っているジョブの待ち時間。</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>キャッシュ内のブロックを含む、受信済みで未書き込みのデータ量。</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>ディスク I/O · %1 · ディスク数：%2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation>（設定値 %1）</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>共有</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1（全体の上限に到達）</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>ジョブの詳細</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>使用中のディスクはありません</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>ジョブの詳細 · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>実行中：%1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>待機中：%1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>最も長く実行中のジョブ：%1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>同時実行ジョブ数の上限は %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>I/O スレッドを共有</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>ハッシュ用の同時読み込みは最大 %1 件</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>このディスクの書き込み待ちによりダウンロードが制限されています。</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>I/O スレッド：</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>ハッシュ計算スレッド：</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>待機中の I/O ジョブ：</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>書き込み待ちの合計：</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>ディスク別キュー</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>ディスク</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>実行中</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>待機中</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>最長待ち時間</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>読み込み速度</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>書き込み速度</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>状態</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>速度は直近 5 秒間の平均です。複数のディスクにまたがるジョブは各ディスクに表示されますが、合計では 1 件として数えます。</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>ピアと遅延</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>書き込み待ちのピア：</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>読み込み待ちのピア：</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>平均待ち時間（直近 5 秒間）：</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>ピアの要求遅延：</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>ディスク統計を取得できません。</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>概要</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>統計情報</translation>
@@ -3034,19 +3269,19 @@ DNSリバインディング攻撃を防ぐために、WebUIサーバーが使用
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>トラッカー統計</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>待機中のトラッカーへのアナウンス：</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>要求の遅延：</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>ピアから要求を受信してからソケット経由で応答を送信するまでの時間</translation>
     </message>
 </context>
 <context>

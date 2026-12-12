@@ -2963,7 +2963,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>დისკი %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (დაშორებული)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>წაკითხვა %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>ჩაწერა %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>ჰეშის შემოწმება %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>სხვა %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>არცერთი</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>წაკითხვა</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>ჩაწერა</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>კეშიდან ჩაწერა</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>ჰეშის შემოწმება</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>სხვა</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>ჩაწერის ზღვარი მიღწეულია</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>კითხვა და ჩაწერა</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>იწერება</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>იკითხება</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>ჰეშის გამოთვლა</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>დაკავებულია</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>ელოდება</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>ჩასაწერი მონაცემები</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>უმოქმედო</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>მიმდინარე დავალებები და დისკის ზღვარი, თუ მითითებულია. დაჯგუფებული წაკითხვები ერთ ადგილს იკავებს.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>რიგში ყველაზე დიდი ხნით დაყოვნებული დავალების ლოდინის დრო.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>მიღებული, ჯერ კიდევ ჩაუწერელი მონაცემები, კეშში არსებული ბლოკების ჩათვლით.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>დისკის შეტანა/გამოტანა · %1 · მოწყობილობები: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (მითითებულია %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>საერთო</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (საერთო ზღვარი მიღწეულია)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>დავალებების დეტალები</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>აქტიური დისკები არ არის</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>დავალებების დეტალები · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>სრულდება: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>რიგშია: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>ყველაზე ხანგრძლივი დავალება: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>ერთდროული დავალებები: მაქსიმუმ %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>შეტანა/გამოტანის საერთო ნაკადები</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>ჰეშისთვის ერთდროული წაკითხვები: მაქსიმუმ %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>ამ დისკზე ჩაწერის მომლოდინე მონაცემები ჩამოტვირთვებს ზღუდავს.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>შეტანა/გამოტანის ნაკადები:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>ჰეშის გამოთვლის ნაკადები:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>შეტანა/გამოტანის დავალებები რიგში:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>სულ ჩასაწერია:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>დისკების რიგები</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>დისკი</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>სრულდება</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>რიგშია</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>უდიდესი ლოდინი</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>კითხვის სიჩქარე</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>ჩაწერის სიჩქარე</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>მდგომარეობა</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>ნაჩვენებია ბოლო 5 წამის საშუალო სიჩქარეები. დავალება, რომელიც რამდენიმე დისკს მოიცავს, თითოეულ დისკთან ჩანს, ჯამში კი მხოლოდ ერთხელ ითვლება.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>პირები და დაყოვნება</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>ჩაწერის მომლოდინე პირები:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>წაკითხვის მომლოდინე პირები:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>საშუალო ლოდინი (ბოლო 5 წმ):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>პირების მოთხოვნების დაყოვნება:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>დისკების სტატისტიკა მიუწვდომელია.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>მიმოხილვა</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>სტატისტიკა</translation>
@@ -2978,11 +3213,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation type="unfinished" />
+        <translation>კეშიდან წარმატებული წაკითხვები:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
-        <translation type="unfinished" />
+        <translation>რიგში ლოდინის საშუალო დრო:</translation>
     </message>
     <message>
         <source>Connected peers:</source>
@@ -2990,19 +3225,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation type="unfinished" />
+        <translation>გაზიარების საერთო თანაფარდობა:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation type="unfinished" />
+        <translation>სულ ჩამოტვირთული:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation type="unfinished" />
+        <translation>სესიაში დაკარგული მონაცემები:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
-        <translation type="unfinished" />
+        <translation>სულ ატვირთული:</translation>
     </message>
     <message>
         <source>Total buffer size:</source>
@@ -3014,7 +3249,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
-        <translation type="unfinished" />
+        <translation>შეტანა/გამოტანის დავალებები რიგში:</translation>
     </message>
     <message>
         <source>Write cache overload:</source>
@@ -3030,19 +3265,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>ტრეკერების სტატისტიკა</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>ტრეკერებისთვის განკუთვნილი განცხადებები რიგში:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>მოთხოვნის დაყოვნება:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>დრო პირისგან მოთხოვნის მიღებიდან სოკეტით პასუხის გაგზავნამდე</translation>
     </message>
 </context>
 <context>

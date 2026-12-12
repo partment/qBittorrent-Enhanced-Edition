@@ -2967,7 +2967,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Δίσκος %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (απομακρυσμένος)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Ανάγνωση %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Εγγραφή %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Έλεγχος κατακερματισμού %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Άλλες %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Καμία</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Ανάγνωση</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Εγγραφή</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Εγγραφή από την κρυφή μνήμη</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Έλεγχος κατακερματισμού</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Άλλες</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Όριο εγγραφής σε ισχύ</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Ανάγνωση και εγγραφή</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Εγγραφή</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Ανάγνωση</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Κατακερματισμός</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Απασχολημένος</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Σε αναμονή</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Εκκρεμείς εγγραφές</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Αδρανής</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Εργασίες σε εξέλιξη και τυχόν όριο ανά δίσκο. Οι ομαδοποιημένες αναγνώσεις καταλαμβάνουν μία θέση.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Χρόνος αναμονής της παλαιότερης εργασίας στην ουρά.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Δεδομένα που ελήφθησαν αλλά δεν γράφτηκαν ακόμη, μαζί με τα τμήματα στην κρυφή μνήμη.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Είσοδος/έξοδος δίσκου · %1 · Συσκευές: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (ρύθμιση: %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Κοινόχρηστα</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (συμπληρώθηκε το συνολικό όριο)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Λεπτομέρειες εργασιών</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Δεν υπάρχουν ενεργοί δίσκοι</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Λεπτομέρειες εργασιών · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Σε εξέλιξη: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Σε ουρά: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Εργασία με τη μεγαλύτερη διάρκεια: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Ταυτόχρονες εργασίες: έως %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Κοινόχρηστα νήματα εισόδου/εξόδου</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Ταυτόχρονες αναγνώσεις για κατακερματισμό: έως %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Οι εκκρεμείς εγγραφές σε αυτόν τον δίσκο περιορίζουν τις λήψεις.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Νήματα εισόδου/εξόδου:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Νήματα κατακερματισμού:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Εργασίες εισόδου/εξόδου σε ουρά:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Σύνολο εκκρεμών εγγραφών:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Ουρές δίσκων</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Δίσκος</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Σε εξέλιξη</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Σε ουρά</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Μέγ. αναμονή</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Ταχύτητα ανάγνωσης</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Ταχύτητα εγγραφής</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Κατάσταση</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Οι ταχύτητες είναι μέσοι όροι των τελευταίων 5 δευτερολέπτων. Οι εργασίες που αφορούν πολλούς δίσκους εμφανίζονται σε κάθε δίσκο και μετρούν μόνο μία φορά στο σύνολο.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Ομότιμοι και καθυστέρηση</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Ομότιμοι σε αναμονή εγγραφής:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Ομότιμοι σε αναμονή ανάγνωσης:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Μέση αναμονή (τελευταία 5 δευτ.):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Καθυστέρηση αιτημάτων ομότιμων:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Τα στατιστικά δίσκων δεν είναι διαθέσιμα.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Επισκόπηση</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Στατιστικά</translation>
@@ -3034,19 +3269,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Στατιστικά ιχνηλατών</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Ανακοινώσεις προς ιχνηλάτες σε ουρά:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Καθυστέρηση αιτήματος:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Χρόνος από τη λήψη ενός αιτήματος από ομότιμο μέχρι την αποστολή της απάντησης μέσω της υποδοχής</translation>
     </message>
 </context>
 <context>

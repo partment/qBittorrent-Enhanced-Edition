@@ -2967,7 +2967,242 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Diskoa %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (urrunekoa)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Irakurketa %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Idazketa %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Hash-egiaztapena %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Bestelakoak %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Bat ere ez</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Irakurketa</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Idazketa</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Cacheko datuen idazketa</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Hash-egiaztapena</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Bestelakoak</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Idazketa-muga lortuta</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Irakurtzen eta idazten</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Idazten</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Irakurtzen</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Hashak kalkulatzen</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Lanpetuta</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Zain</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Idazteko zain</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Geldirik</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Uneko lanak eta disko bakoitzaren muga, halakorik badago. Multzokatutako irakurketek leku bakarra hartzen dute.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Ilaran denbora gehien daraman lanaren itxaronaldia.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Jasotako baina oraindik idatzi gabeko datuak, cacheko blokeak barne.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Diskoko S/I · %1 · Gailuak: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (ezarritakoa: %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Partekatuak</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (muga orokorra lortuta)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Lanen xehetasunak</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Ez dago disko aktiborik</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Lanen xehetasunak · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Abian: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Ilaran: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Luzaroen exekutatzen ari den lana: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Aldibereko lanak: gehienez %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>S/I hari partekatuak</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Hashak kalkulatzeko aldibereko irakurketak: gehienez %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Disko honetan idazteko zain dauden datuek deskargak mugatzen dituzte.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>S/I hariak:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Hashak kalkulatzeko hariak:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>S/I lanak ilaran:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Idazteko zain guztira:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Diskoen ilarak</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Diskoa</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Abian</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Ilaran</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Itxaronaldi luzeena</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Irakurketa-abiadura</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Idazketa-abiadura</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Egoera</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Abiadurak azken 5 segundoetako batezbestekoak dira. Hainbat disko erabiltzen dituzten lanak disko bakoitzean agertzen dira eta guztizkoan behin bakarrik zenbatzen dira.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Parekoak eta latentzia</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Idazteko zain dauden parekoak:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Irakurtzeko zain dauden parekoak:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Batez besteko itxaronaldia (azken 5 s):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Parekoen eskaeren latentzia:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Diskoen estatistikak ez daude erabilgarri.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Ikuspegi orokorra</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Estatistikak</translation>
@@ -3034,19 +3269,19 @@ Erabili ';' sarrera ugari banantzeko. '*' ordez-hizkia erabili daiteke.</transla
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Aztarnarien estatistikak</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Aztarnarientzako iragarkiak ilaran:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Eskaeraren latentzia:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Pareko baten eskaera jasotzen denetik erantzuna socketaren bidez bidali arteko denbora</translation>
     </message>
 </context>
 <context>

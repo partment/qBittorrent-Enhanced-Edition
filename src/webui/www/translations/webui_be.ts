@@ -2969,7 +2969,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Дыск %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (аддалены)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Чытанне %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Запіс %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Праверка хэша %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Іншыя %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Няма</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Чытанне</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Запіс</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Запіс з кэша</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Праверка хэша</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Іншыя</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Дасягнуты ліміт запісу</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Чытанне і запіс</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Запіс</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Чытанне</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Хэшаванне</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Заняты</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Чаканне</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Чакае запісу</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Прастой</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Бягучыя заданні і ліміт для дыска, калі ён зададзены. Група запытаў чытання займае адно месца.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Час чакання найстарэйшага задання ў чарзе.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Атрыманыя, але яшчэ не запісаныя даныя, уключаючы блокі ў кэшы.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Дыскавы ўвод-вывад · %1 · Прылады: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (зададзена %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Агульныя</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (дасягнуты агульны ліміт)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Звесткі пра заданні</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Няма актыўных дыскаў</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Звесткі пра заданні · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Выконваецца: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>У чарзе: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Найдаўжэй выконваецца: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Адначасовых заданняў: да %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Агульныя плыні ўводу-вываду</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Адначасовых чытанняў для праверкі хэша: да %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Чарга запісу на гэты дыск абмяжоўвае спампоўванне.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Плыні ўводу-вываду:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Плыні хэшавання:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Заданні ўводу-вываду ў чарзе:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Усяго чакае запісу:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Чэргі дыскаў</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Дыск</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Выконваецца</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>У чарзе</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Макс. чаканне</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Хуткасць чытання</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Хуткасць запісу</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Стан</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Хуткасці асераднёныя за апошнія 5 секунд. Заданні на некалькіх дысках паказваюцца на кожным з іх, а ў выніку ўлічваюцца толькі адзін раз.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Піры і затрымка</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Піры, што чакаюць запісу:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Піры, што чакаюць чытання:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Сярэдняе чаканне (апошнія 5 с):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Затрымка запытаў піраў:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Статыстыка дыскаў недаступная.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Агляд</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Статыстыка</translation>

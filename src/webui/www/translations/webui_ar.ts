@@ -2967,7 +2967,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>القرص %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (بعيد)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>قراءة %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>كتابة %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>التحقق من التجزئة %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>أخرى %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>لا شيء</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>قراءة</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>كتابة</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>كتابة من الذاكرة المؤقتة</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>التحقق من التجزئة</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>أخرى</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>بلغت الكتابة حدها</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>قراءة وكتابة</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>كتابة</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>قراءة</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>حساب التجزئة</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>مشغول</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>في الانتظار</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>كتابات معلّقة</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>خامل</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>المهام الجارية والحد الخاص بالقرص إن وُجد. تشغل طلبات القراءة المجمّعة خانة واحدة.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>مدة انتظار أقدم مهمة ما زالت في الطابور.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>البيانات المستلمة التي لم تُكتب بعد، بما فيها الكتل المخزّنة مؤقتًا.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>إدخال وإخراج القرص · %1 · الأجهزة: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (القيمة المحددة %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>مشتركة</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (تم بلوغ الحد العام)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>تفاصيل المهام</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>لا توجد أقراص نشطة</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>تفاصيل المهام · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>قيد التنفيذ: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>في الطابور: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>أطول مهمة جارية: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>الحد الأقصى للمهام المتزامنة: %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>خيوط إدخال وإخراج مشتركة</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>الحد الأقصى لعمليات القراءة المتزامنة للتجزئة: %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>تحدّ الكتابات المعلّقة على هذا القرص من سرعة التنزيل.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>خيوط الإدخال والإخراج:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>خيوط حساب التجزئة:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>مهام الإدخال والإخراج في الطابور:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>إجمالي البيانات بانتظار الكتابة:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>طوابير الأقراص</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>القرص</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>قيد التنفيذ</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>في الطابور</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>أطول انتظار</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>سرعة القراءة</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>سرعة الكتابة</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>الحالة</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>السرعات هي متوسط آخر 5 ثوانٍ. تظهر المهام التي تشمل عدة أقراص على كل قرص وتُحتسب مرة واحدة فقط في المجموع.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>الأقران وزمن الاستجابة</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>أقران ينتظرون الكتابة:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>أقران ينتظرون القراءة:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>متوسط الانتظار (آخر 5 ثوانٍ):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>زمن الاستجابة لطلبات الأقران:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>إحصاءات الأقراص غير متاحة.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>نظرة عامة</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>الإحصائيات</translation>
@@ -3034,19 +3269,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>إحصاءات المتتبعات</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>إعلانات المتتبعات في الطابور:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>زمن الاستجابة للطلب:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>الوقت من استلام طلب من قرين حتى إرسال الرد عبر المقبس</translation>
     </message>
 </context>
 <context>

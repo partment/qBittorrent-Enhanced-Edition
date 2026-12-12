@@ -40,6 +40,7 @@ public:
 
 private slots:
     void infoAction();
+    void diskIOStatsAction();
     void speedLimitsModeAction();
     void setSpeedLimitsModeAction();
     void toggleSpeedLimitsModeAction();

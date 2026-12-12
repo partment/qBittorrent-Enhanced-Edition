@@ -13,6 +13,7 @@ add_library(qbt_base STATIC
     bittorrent/categoryoptions.h
     bittorrent/common.h
     bittorrent/customstorage.h
+    bittorrent/diskiostats.h
     bittorrent/dbresumedatastorage.h
     bittorrent/downloadpathoption.h
     bittorrent/downloadpriority.h
@@ -145,6 +146,7 @@ add_library(qbt_base STATIC
     bittorrent/bencoderesumedatastorage.cpp
     bittorrent/categoryoptions.cpp
     bittorrent/customstorage.cpp
+    bittorrent/diskiostats.cpp
     bittorrent/dbresumedatastorage.cpp
     bittorrent/downloadpathoption.cpp
     bittorrent/downloadpriority.cpp

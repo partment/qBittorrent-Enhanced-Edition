@@ -192,6 +192,7 @@ namespace
         map[KEY_TRANSFER_AVERAGE_TIME_QUEUE] = cacheStatus.averageJobTime;
         map[KEY_TRANSFER_TOTAL_QUEUED_SIZE] = cacheStatus.queuedBytes;
         map[KEY_TRANSFER_REQUEST_LATENCY] = cacheStatus.requestLatency;
+        map[u"has_disk_io_stats"_s] = !cacheStatus.diskIO.backend.isEmpty();
 
         map[KEY_TRANSFER_LAST_EXTERNAL_ADDRESS_V4] = session->lastExternalIPv4Address();
         map[KEY_TRANSFER_LAST_EXTERNAL_ADDRESS_V6] = session->lastExternalIPv6Address();

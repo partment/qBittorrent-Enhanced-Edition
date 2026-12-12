@@ -2963,7 +2963,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>دیسک %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (راه دور)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>خواندن %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>نوشتن %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>بررسی هش %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>سایر %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>هیچ‌کدام</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>خواندن</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>نوشتن</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>نوشتن از حافظهٔ نهان</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>بررسی هش</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>سایر</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>سقف نوشتن پر شده</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>در حال خواندن و نوشتن</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>در حال نوشتن</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>در حال خواندن</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>در حال محاسبهٔ هش</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>مشغول</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>در انتظار</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>در انتظار نوشتن</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>بی‌کار</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>کارهای در حال اجرا و محدودیت هر دیسک، در صورت وجود. درخواست‌های خواندن گروهی یک جایگاه می‌گیرند.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>زمان انتظار قدیمی‌ترین کاری که هنوز در صف است.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>داده‌های دریافت‌شده‌ای که هنوز نوشته نشده‌اند، از جمله بلوک‌های حافظهٔ نهان.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>ورودی/خروجی دیسک · %1 · دستگاه‌ها: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (تنظیم‌شده روی %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>مشترک</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (سقف کلی پر شده)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>جزئیات کارها</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>دیسک فعالی وجود ندارد</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>جزئیات کارها · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>در حال اجرا: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>در صف: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>طولانی‌ترین کار در حال اجرا: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>حداکثر کارهای هم‌زمان: %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>رشته‌های مشترک ورودی/خروجی</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>حداکثر خواندن‌های هم‌زمان برای هش: %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>داده‌های در انتظار نوشتن روی این دیسک سرعت بارگیری را محدود می‌کنند.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>رشته‌های ورودی/خروجی:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>رشته‌های محاسبهٔ هش:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>کارهای ورودی/خروجی در صف:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>کل داده‌های در انتظار نوشتن:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>صف‌های دیسک</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>دیسک</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>در حال اجرا</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>در صف</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>بیشترین انتظار</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>سرعت خواندن</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>سرعت نوشتن</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>وضعیت</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>سرعت‌ها میانگین ۵ ثانیهٔ گذشته هستند. کارهای چنددیسکی برای هر دیسک نمایش داده می‌شوند و در مجموع فقط یک بار شمرده می‌شوند.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>همتاها و تأخیر</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>همتاهای در انتظار نوشتن:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>همتاهای در انتظار خواندن:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>میانگین انتظار (۵ ثانیهٔ گذشته):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>تأخیر درخواست همتاها:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>آمار دیسک در دسترس نیست.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>نمای کلی</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>آمار</translation>
@@ -2978,27 +3213,27 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation type="unfinished" />
+        <translation>خواندن موفق از حافظهٔ نهان:</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
-        <translation type="unfinished" />
+        <translation>میانگین زمان انتظار در صف:</translation>
     </message>
     <message>
         <source>Connected peers:</source>
-        <translation type="unfinished" />
+        <translation>همتاهای متصل:</translation>
     </message>
     <message>
         <source>All-time share ratio:</source>
-        <translation type="unfinished" />
+        <translation>نسبت اشتراک‌گذاری کل:</translation>
     </message>
     <message>
         <source>All-time download:</source>
-        <translation type="unfinished" />
+        <translation>کل بارگیری‌ها:</translation>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation type="unfinished" />
+        <translation>داده‌های هدررفته در این نشست:</translation>
     </message>
     <message>
         <source>All-time upload:</source>
@@ -3014,35 +3249,35 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
-        <translation type="unfinished" />
+        <translation>کارهای ورودی/خروجی در صف:</translation>
     </message>
     <message>
         <source>Write cache overload:</source>
-        <translation type="unfinished" />
+        <translation>اضافه‌بار حافظهٔ نهان نوشتن:</translation>
     </message>
     <message>
         <source>Read cache overload:</source>
-        <translation type="unfinished" />
+        <translation>اضافه‌بار حافظهٔ نهان خواندن:</translation>
     </message>
     <message>
         <source>Total queued size:</source>
-        <translation type="unfinished" />
+        <translation>حجم کل صف:</translation>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>آمار ردیاب‌ها</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>اعلان‌های ردیاب در صف:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>تأخیر درخواست:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>مدت زمان از دریافت درخواست همتا تا ارسال پاسخ از طریق سوکت</translation>
     </message>
 </context>
 <context>

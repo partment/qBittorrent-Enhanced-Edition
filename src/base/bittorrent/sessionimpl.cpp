@@ -6825,6 +6825,61 @@ void SessionImpl::handleSessionStatsAlert(const lt::session_stats_alert *alert)
 
     m_cacheStatus.requestLatency = stats[m_metricIndices.disk.requestLatency];
 
+#ifdef TORRENT_DISK_IO_STATS_VERSION
+    const auto &snapshot = alert->disk_io;
+    DiskIOStats &io = m_cacheStatus.diskIO;
+    if (snapshot.backend.empty())
+    {
+        io = {};
+        m_cacheStatus.queuedBytes = 0;
+    }
+    else
+    {
+        io.backend = QString::fromStdString(snapshot.backend);
+        io.ioBusy = snapshot.io_busy;
+        io.ioLimit = snapshot.io_limit;
+        io.ioConfigured = snapshot.io_configured;
+        io.hashBusy = snapshot.hash_busy;
+        io.hashLimit = snapshot.hash_limit;
+        io.queuedJobs = snapshot.queued_jobs;
+        io.pendingWriteBytes = snapshot.pending_write_bytes;
+        io.writeLimitBytes = snapshot.write_limit_bytes;
+        io.writeLimited = snapshot.write_limited;
+        io.devices.clear();
+        DiskIOStats::Sample sample;
+        sample.timestampUs = lt::total_microseconds(alert->timestamp().time_since_epoch());
+        sample.queueTimeUs = snapshot.total_queue_time_us;
+        sample.jobsStarted = snapshot.total_jobs_started;
+        const auto counts = [](const lt::disk_job_counts &jobs) -> DiskIOStats::Jobs
+        {
+            return {jobs.reads, jobs.writes, jobs.hashes, jobs.other};
+        };
+        for (const auto &device : snapshot.devices)
+        {
+            const QString id = QString::fromStdString(device.id);
+            sample.bytes.insert(id, DiskIOStats::Bytes {device.bytes_read, device.bytes_written});
+            io.devices.append(DiskIOStats::Device {
+                .id = id,
+                .name = QString::fromStdString(device.name),
+                .type = QString::fromStdString(device.type),
+                .running = counts(device.running),
+                .queued = counts(device.queued),
+                .concurrencyLimit = device.concurrency_limit,
+                .hashLimit = device.hash_limit,
+                .oldestQueuedUs = device.oldest_queued_us,
+                .oldestRunningUs = device.oldest_running_us,
+                .oldestRunningKind = QString::fromStdString(device.oldest_running_kind),
+                .pendingWriteBytes = device.pending_write_bytes,
+                .writeLimited = device.write_limited
+            });
+        }
+        io.updateRates(std::move(sample));
+        m_cacheStatus.queuedBytes = io.pendingWriteBytes;
+        m_cacheStatus.jobQueueLength = io.queuedJobs;
+        m_cacheStatus.averageJobTime = std::max<qint64>(0, io.averageQueueTimeUs);
+    }
+#endif
+
     // Use the sum of per-torrent payload rates instead of session-level
     // instantaneous rate calculation. Per-torrent rates are smoothed by
     // libtorrent, producing stable values consistent with the transfer list.

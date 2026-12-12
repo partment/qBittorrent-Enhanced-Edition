@@ -2967,7 +2967,242 @@ Utiliser ';' pour diviser plusieurs entrées. Le caractère générique '*' peut
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disque %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (distant)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Lecture %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Écriture %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Vérification du hachage %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Autres %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Aucune</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Lecture</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Écriture</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Écriture différée</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Vérification du hachage</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Autres</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Limite d’écriture atteinte</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Lecture et écriture</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Écriture</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Lecture</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Hachage</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Occupé</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>En attente</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Écritures en attente</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Inactif</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Tâches en cours et limite éventuelle par disque. Une lecture groupée occupe une seule place.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Temps écoulé depuis la mise en file de la tâche qui attend depuis le plus longtemps.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Données reçues mais pas encore écrites, y compris les blocs en cache.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>E/S disque · %1 · Périphériques : %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (valeur configurée : %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Partagés</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (limite globale atteinte)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Détail des tâches</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Aucun disque actif</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Détail des tâches · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>En cours : %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>En file : %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Tâche en cours la plus longue : %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Tâches simultanées : %1 au maximum</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Threads d’E/S partagés</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Lectures simultanées pour le hachage : %1 au maximum</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Les écritures en attente sur ce disque limitent les téléchargements.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Threads d’E/S :</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Threads de hachage :</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Tâches d’E/S en attente :</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Total des écritures en attente :</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Files d’attente des disques</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disque</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>En cours</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>En file</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Attente max.</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Débit en lecture</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Débit en écriture</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>État</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Les débits sont des moyennes sur les 5 dernières secondes. Une tâche portant sur plusieurs disques apparaît sur chacun d’eux et ne compte qu’une fois dans le total.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Pairs et latence</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Pairs en attente d’écriture :</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Pairs en attente de lecture :</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Attente moyenne (5 dernières secondes) :</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Latence des requêtes des pairs :</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Les statistiques des disques sont indisponibles.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Vue d’ensemble</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistiques</translation>

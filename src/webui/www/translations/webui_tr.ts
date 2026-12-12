@@ -2968,7 +2968,242 @@ sunucusu tarafından kullanılan etki alanı adlarına eklemelisiniz.
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disk %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (uzak)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Okuma %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Yazma %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Sağlama denetimi %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Diğer %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Yok</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Okuma</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Yazma</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Önbellekten yazma</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Sağlama denetimi</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Diğer</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Yazma sınırına ulaşıldı</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Okunuyor ve yazılıyor</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Yazılıyor</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Okunuyor</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Sağlama hesaplanıyor</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Meşgul</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Bekliyor</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Yazılmayı bekleyen</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Boşta</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Çalışan işler ve varsa disk başına sınır. Gruplanmış okumalar tek yer kaplar.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Kuyruktaki en eski işin bekleme süresi.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Önbellekteki bloklar dahil, alınan ancak henüz yazılmayan veriler.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Disk G/Ç · %1 · Aygıt sayısı: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (ayarlanan %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Paylaşımlı</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (genel sınıra ulaşıldı)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>İş ayrıntıları</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Etkin disk yok</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>İş ayrıntıları · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Çalışıyor: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Kuyrukta: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>En uzun süredir çalışan iş: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Eş zamanlı iş sayısı: en fazla %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Paylaşılan G/Ç iş parçacıkları</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Sağlama için eş zamanlı okuma sayısı: en fazla %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Bu diskte yazılmayı bekleyen veriler indirmeleri sınırlıyor.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>G/Ç iş parçacıkları:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Sağlama iş parçacıkları:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Kuyruktaki G/Ç işleri:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Yazılmayı bekleyen toplam veri:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Disk kuyrukları</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disk</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Çalışıyor</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Kuyrukta</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>En uzun bekleme</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Okuma hızı</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Yazma hızı</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Durum</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Hızlar son 5 saniyenin ortalamasıdır. Birden çok diski kapsayan işler her diskte gösterilir ve toplamda yalnızca bir kez sayılır.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Eşler ve gecikme</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Yazmayı bekleyen eşler:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Okumayı bekleyen eşler:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Ortalama bekleme (son 5 saniye):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Eş isteği gecikmesi:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Disk istatistikleri kullanılamıyor.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Genel bakış</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>İstatistikler</translation>

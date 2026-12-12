@@ -2967,7 +2967,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Levy %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (etälevy)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Luku %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Kirjoitus %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Tiivisteen tarkistus %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Muut %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Ei mitään</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Luku</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Kirjoitus</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Takaisinkirjoitus</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Tiivisteen tarkistus</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Muut</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Kirjoitusraja saavutettu</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Lukee ja kirjoittaa</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Kirjoittaa</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Lukee</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Laskee tiivistettä</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Varattu</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Odottaa</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Kirjoitusjonossa</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Jouten</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Käynnissä olevat työt ja mahdollinen levykohtainen raja. Yhdistetyt lukupyynnöt vievät yhden paikan.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Jonon vanhimman työn odotusaika.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Vastaanotetut, vielä kirjoittamattomat tiedot välimuistissa olevat lohkot mukaan lukien.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Levyn I/O · %1 · Laitteet: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (asetettu %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Jaetut</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (yleinen raja saavutettu)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Työn tiedot</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Ei aktiivisia levyjä</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Työn tiedot · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Käynnissä: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Jonossa: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Pisimpään käynnissä: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Samanaikaisia töitä enintään %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Jaetut I/O-säikeet</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Samanaikaisia lukuja tiivisteitä varten enintään %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Tämän levyn kirjoitusjono rajoittaa latauksia.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>I/O-säikeet:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Tiivisteiden laskentasäikeet:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>I/O-töitä jonossa:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Kirjoitusjonossa yhteensä:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Levyjonot</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Levy</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Käynnissä</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Jonossa</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Pisin odotus</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Lukunopeus</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Kirjoitusnopeus</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Tila</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Nopeudet ovat viimeisten 5 sekunnin keskiarvoja. Useaa levyä käyttävät työt näkyvät jokaisen levyn kohdalla ja lasketaan kokonaissummaan vain kerran.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Vertaiset ja viive</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Kirjoitusta odottavat vertaiset:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Lukua odottavat vertaiset:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Keskimääräinen odotus (viimeiset 5 s):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Vertaispyyntöjen viive:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Levytilastoja ei ole saatavilla.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Yleiskatsaus</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Tilastot</translation>
@@ -3042,11 +3277,11 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Pyynnön viive:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Aika vertaisen pyynnön vastaanottamisesta vastauksen lähettämiseen pistokkeen kautta</translation>
     </message>
 </context>
 <context>

@@ -2968,7 +2968,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Reads %1</source>
+        <translation>讀取 %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>寫入 %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>雜湊讀取 %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>其他 %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>無</translation>
+    </message>
+    <message>
+        <source>Disk %1</source>
+        <translation>磁碟 %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1（遠端）</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>待寫量達門檻</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>讀寫中</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>寫入中</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>讀取中</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>雜湊中</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>忙碌</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>等待中</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>待寫量</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>閒置</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>磁碟 I/O · %1 · %2 顆磁碟</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation>（設定 %1）</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>共用</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1（已達全域限制）</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>工作明細</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>目前沒有使用中的磁碟</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>讀取</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>寫入</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>寫回</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>雜湊讀取</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>其他</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>最多並行 %1 筆工作</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>共用 I/O 執行緒</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>最多同時執行 %1 筆雜湊讀取</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>這顆磁碟的待寫量已達門檻，部分下載暫緩接收資料。</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>工作明細 · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>執行中：%1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>排隊中：%1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>執行最久的工作：%1</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>目前無法取得磁碟統計資料。</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>一般 I/O 執行緒：</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>雜湊執行緒：</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>排隊中的工作：</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>全域待寫量：</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>各磁碟佇列</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>磁碟</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>執行中</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>排隊中</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>最久排隊</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>讀取速度</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>寫入速度</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>狀態</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>讀寫速度取最近 5 秒的平均值。跨碟工作會顯示在各相關磁碟，全域只計一次。</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>整體連線與延遲</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>等候寫入的 peer：</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>等候讀取的 peer：</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>平均排隊時間（最近 5 秒）：</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Peer 請求延遲：</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>目前執行的工作數與每顆磁碟的並行上限（若有）。多筆讀取合併執行時只占一個名額。</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>目前仍在排隊的工作中，等候最久的一筆已經等了多久。</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>已接收但尚未完成寫入的資料量，包含快取中的區塊。</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>總覽</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>統計資料</translation>
@@ -2983,15 +3218,15 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Read cache hits:</source>
-        <translation>讀取快取次數：</translation>
+        <translation>讀取快取命中率：</translation>
     </message>
     <message>
         <source>Average time in queue:</source>
-        <translation>在佇列的平均時間：</translation>
+        <translation>平均排隊時間：</translation>
     </message>
     <message>
         <source>Connected peers:</source>
-        <translation>已連線的下載者：</translation>
+        <translation>已連線的 peer：</translation>
     </message>
     <message>
         <source>All-time share ratio:</source>
@@ -3003,7 +3238,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Session waste:</source>
-        <translation>今期丟棄：</translation>
+        <translation>本次丟棄的資料量：</translation>
     </message>
     <message>
         <source>All-time upload:</source>
@@ -3011,7 +3246,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Total buffer size:</source>
-        <translation>總緩衝大小：</translation>
+        <translation>緩衝區總大小：</translation>
     </message>
     <message>
         <source>Performance statistics</source>
@@ -3019,7 +3254,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Queued I/O jobs:</source>
-        <translation>佇列的 I/O 任務：</translation>
+        <translation>排隊中的 I/O 工作：</translation>
     </message>
     <message>
         <source>Write cache overload:</source>
@@ -3031,7 +3266,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>Total queued size:</source>
-        <translation>總佇列大小：</translation>
+        <translation>佇列資料總量：</translation>
     </message>
     <message>
         <source>Tracker statistics</source>
@@ -3047,7 +3282,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation>從收到 peer 的請求，到透過插座回傳回應所花費的時間</translation>
+        <translation>從收到 peer 的請求到透過通訊端送出回應所需的時間</translation>
     </message>
 </context>
 <context>

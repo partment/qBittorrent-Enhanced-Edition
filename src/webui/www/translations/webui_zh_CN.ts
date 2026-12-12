@@ -2968,7 +2968,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</source>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>磁盘 %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1（远程）</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>读取 %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>写入 %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>哈希校验 %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>其他 %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>无</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>读取</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>写入</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>回写</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>哈希校验</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>其他</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>达到待写入上限</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>正在读写</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>正在写入</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>正在读取</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>正在校验</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>忙碌</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>等待中</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>待写入</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>空闲</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>当前运行的任务数和单个磁盘的并发上限（如有）。多次读取合并后只占一个名额。</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>仍在排队的任务中，等待时间最长的任务已等待多久。</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>已接收但尚未写入的数据量，包括缓存中的数据块。</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>磁盘 I/O · %1 · 磁盘数：%2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation>（配置值 %1）</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>共享</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1（已达到全局上限）</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>任务详情</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>当前没有使用中的磁盘</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>任务详情 · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>运行中：%1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>排队中：%1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>运行时间最长的任务：%1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>最多同时执行 %1 个任务</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>共享 I/O 线程</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>最多同时执行 %1 个哈希校验读取任务</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>此磁盘的待写入数据量已限制下载速度。</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>I/O 线程：</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>哈希校验线程：</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>排队中的 I/O 任务：</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>待写入总量：</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>磁盘队列</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>磁盘</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>运行中</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>排队中</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>最长等待</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>读取速度</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>写入速度</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>状态</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>读写速度为最近 5 秒的平均值。跨磁盘任务会显示在每个相关磁盘下，汇总时只计一次。</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>用户与延迟</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>等待写入的用户：</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>等待读取的用户：</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>平均等待时间（最近 5 秒）：</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>用户请求延迟：</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>无法获取磁盘统计信息。</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>概览</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>统计</translation>

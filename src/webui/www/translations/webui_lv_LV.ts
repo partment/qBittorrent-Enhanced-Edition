@@ -2967,7 +2967,242 @@ Izmantojiet ';' lai atdalītu vairākus vārdus. Varat izmantot vietturi '*'.</t
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disks %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (attāls)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Lasīšana %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Rakstīšana %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Jaucējvērtības pārbaude %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Citi %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Nav</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Lasīšana</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Rakstīšana</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Ierakste no kešatmiņas</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Jaucējvērtības pārbaude</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Citi</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Sasniegts rakstīšanas ierobežojums</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Lasa un raksta</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Raksta</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Lasa</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Aprēķina jaucējvērtību</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Aizņemts</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Gaida</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Gaida ieraksti</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Dīkstāve</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Pašreizējie uzdevumi un diska ierobežojums, ja tāds ir. Apvienoti lasīšanas pieprasījumi aizņem vienu vietu.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Rindā visilgāk gaidošā uzdevuma gaidīšanas laiks.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Saņemtie, bet vēl neierakstītie dati, ieskaitot blokus kešatmiņā.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Diska ievade/izvade · %1 · Ierīces: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (iestatīts %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Kopīgoti</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (sasniegts kopējais ierobežojums)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Uzdevumu informācija</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Nav aktīvu disku</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Uzdevumu informācija · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Izpildē: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Rindā: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Visilgāk izpildītais uzdevums: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Vienlaicīgi uzdevumi: līdz %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Kopīgoti ievades/izvades pavedieni</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Vienlaicīgas lasīšanas jaucējvērtības pārbaudei: līdz %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Dati, kas gaida ieraksti šajā diskā, ierobežo lejupielādes.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>Ievades/izvades pavedieni:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Jaucējvērtības aprēķina pavedieni:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Ievades/izvades uzdevumi rindā:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Kopā gaida ieraksti:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Disku rindas</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disks</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Izpildē</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Rindā</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Ilgākā gaidīšana</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Lasīšanas ātrums</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Rakstīšanas ātrums</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Stāvoklis</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Ātrumi ir vidējās vērtības pēdējās 5 sekundēs. Uzdevumi, kas aptver vairākus diskus, parādās pie katra diska un kopsummā tiek ieskaitīti tikai vienreiz.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Dalībnieki un aizture</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Dalībnieki, kas gaida rakstīšanu:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Dalībnieki, kas gaida lasīšanu:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Vidējā gaidīšana (pēdējās 5 s):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Dalībnieku pieprasījumu aizture:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Disku statistika nav pieejama.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Pārskats</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistika</translation>
@@ -3034,19 +3269,19 @@ Izmantojiet ';' lai atdalītu vairākus vārdus. Varat izmantot vietturi '*'.</t
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Sekotāju statistika</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Rindā esošie paziņojumi sekotājiem:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Pieprasījuma aizture:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>Laiks no dalībnieka pieprasījuma saņemšanas līdz atbildes nosūtīšanai caur ligzdu</translation>
     </message>
 </context>
 <context>

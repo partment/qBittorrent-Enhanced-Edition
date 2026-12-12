@@ -2967,7 +2967,242 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disk %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (remote)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Reads %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Writes %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Hash checks %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Other %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>None</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Read</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Write</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Writeback</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Hash check</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Other</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Write limit reached</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Reading and writing</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Writing</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Reading</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Hashing</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Busy</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Waiting</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Pending writes</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Idle</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Time spent waiting by the oldest job still in the queue.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Data accepted but not yet written, including cached blocks.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Disk I/O · %1 · Devices: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (configured %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Shared</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (global limit reached)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Job details</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>No active disks</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Job details · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Running: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Queued: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Longest running: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Concurrent jobs: up to %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Shared I/O threads</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Concurrent hash reads: up to %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Pending writes on this disk are limiting downloads.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>I/O threads:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Hashing threads:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>Queued I/O jobs:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Total pending writes:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Disk queues</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disk</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Running</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Queued</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Longest wait</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Read speed</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Write speed</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Status</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Peers and latency</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Peers waiting for writes:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Peers waiting for reads:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Average wait (last 5 seconds):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Peer request latency:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Disk statistics are unavailable.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Overview</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistics</translation>
@@ -3034,19 +3269,19 @@ Use ';' to split multiple entries. Can use wildcard '*'.</translation>
     </message>
     <message>
         <source>Tracker statistics</source>
-        <translation type="unfinished" />
+        <translation>Tracker statistics</translation>
     </message>
     <message>
         <source>Queued tracker announces:</source>
-        <translation type="unfinished" />
+        <translation>Queued tracker announces:</translation>
     </message>
     <message>
         <source>Request latency:</source>
-        <translation type="unfinished" />
+        <translation>Request latency:</translation>
     </message>
     <message>
         <source>The time it takes from receiving a request from a peer until we're sending the response back on the socket</source>
-        <translation type="unfinished" />
+        <translation>The time it takes from receiving a request from a peer until we're sending the response back on the socket</translation>
     </message>
 </context>
 <context>

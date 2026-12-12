@@ -2968,7 +2968,242 @@ Použijte ';' pro oddělení více položek. Můžete použít masku '*'.</trans
     <name>SpeedLimitDialog</name>
 </context>
 <context>
+    <name>DiskIOStatsWidget</name>
+    <message>
+        <source>Disk %1</source>
+        <translation>Disk %1</translation>
+    </message>
+    <message>
+        <source>%1 (remote)</source>
+        <translation>%1 (vzdálený)</translation>
+    </message>
+    <message>
+        <source>Reads %1</source>
+        <translation>Čtení %1</translation>
+    </message>
+    <message>
+        <source>Writes %1</source>
+        <translation>Zápis %1</translation>
+    </message>
+    <message>
+        <source>Hash checks %1</source>
+        <translation>Kontrola hashe %1</translation>
+    </message>
+    <message>
+        <source>Other %1</source>
+        <translation>Ostatní %1</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Žádné</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>Čtení</translation>
+    </message>
+    <message>
+        <source>Write</source>
+        <translation>Zápis</translation>
+    </message>
+    <message>
+        <source>Writeback</source>
+        <translation>Zápis z mezipaměti</translation>
+    </message>
+    <message>
+        <source>Hash check</source>
+        <translation>Kontrola hashe</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>Ostatní</translation>
+    </message>
+    <message>
+        <source>Write limit reached</source>
+        <translation>Dosažen limit zápisu</translation>
+    </message>
+    <message>
+        <source>Reading and writing</source>
+        <translation>Čtení a zápis</translation>
+    </message>
+    <message>
+        <source>Writing</source>
+        <translation>Zápis</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Čtení</translation>
+    </message>
+    <message>
+        <source>Hashing</source>
+        <translation>Výpočet hashe</translation>
+    </message>
+    <message>
+        <source>Busy</source>
+        <translation>Zaneprázdněn</translation>
+    </message>
+    <message>
+        <source>Waiting</source>
+        <translation>Čeká</translation>
+    </message>
+    <message>
+        <source>Pending writes</source>
+        <translation>Čeká na zápis</translation>
+    </message>
+    <message>
+        <source>Idle</source>
+        <translation>Nečinný</translation>
+    </message>
+    <message>
+        <source>Current jobs and the per-disk limit, if any. A batch of reads uses one slot.</source>
+        <translation>Běžící úlohy a případný limit pro disk. Sloučená čtení zabírají jedno místo.</translation>
+    </message>
+    <message>
+        <source>Time spent waiting by the oldest job still in the queue.</source>
+        <translation>Doba čekání nejstarší úlohy ve frontě.</translation>
+    </message>
+    <message>
+        <source>Data accepted but not yet written, including cached blocks.</source>
+        <translation>Přijatá, dosud nezapsaná data včetně bloků v mezipaměti.</translation>
+    </message>
+    <message>
+        <source>Disk I/O · %1 · Devices: %2</source>
+        <translation>Diskové I/O · %1 · Zařízení: %2</translation>
+    </message>
+    <message>
+        <source> (configured %1)</source>
+        <translation> (nastaveno %1)</translation>
+    </message>
+    <message>
+        <source>Shared</source>
+        <translation>Sdílená</translation>
+    </message>
+    <message>
+        <source>%1 (global limit reached)</source>
+        <translation>%1 (dosažen celkový limit)</translation>
+    </message>
+    <message>
+        <source>Job details</source>
+        <translation>Podrobnosti úloh</translation>
+    </message>
+    <message>
+        <source>No active disks</source>
+        <translation>Žádné aktivní disky</translation>
+    </message>
+    <message>
+        <source>Job details · %1</source>
+        <translation>Podrobnosti úloh · %1</translation>
+    </message>
+    <message>
+        <source>Running: %1</source>
+        <translation>Běží: %1</translation>
+    </message>
+    <message>
+        <source>Queued: %1</source>
+        <translation>Ve frontě: %1</translation>
+    </message>
+    <message>
+        <source>Longest running: %1</source>
+        <translation>Nejdéle běžící úloha: %1</translation>
+    </message>
+    <message>
+        <source>Concurrent jobs: up to %1</source>
+        <translation>Souběžné úlohy: nejvýše %1</translation>
+    </message>
+    <message>
+        <source>Shared I/O threads</source>
+        <translation>Sdílená I/O vlákna</translation>
+    </message>
+    <message>
+        <source>Concurrent hash reads: up to %1</source>
+        <translation>Souběžná čtení pro kontrolu hashe: nejvýše %1</translation>
+    </message>
+    <message>
+        <source>Pending writes on this disk are limiting downloads.</source>
+        <translation>Čekající zápisy na tento disk omezují stahování.</translation>
+    </message>
+    <message>
+        <source>I/O threads:</source>
+        <translation>I/O vlákna:</translation>
+    </message>
+    <message>
+        <source>Hashing threads:</source>
+        <translation>Vlákna pro výpočet hashe:</translation>
+    </message>
+    <message>
+        <source>Queued I/O jobs:</source>
+        <translation>I/O úlohy ve frontě:</translation>
+    </message>
+    <message>
+        <source>Total pending writes:</source>
+        <translation>Celkem čeká na zápis:</translation>
+    </message>
+    <message>
+        <source>Disk queues</source>
+        <translation>Fronty disků</translation>
+    </message>
+    <message>
+        <source>Disk</source>
+        <translation>Disk</translation>
+    </message>
+    <message>
+        <source>Running</source>
+        <translation>Běží</translation>
+    </message>
+    <message>
+        <source>Queued</source>
+        <translation>Ve frontě</translation>
+    </message>
+    <message>
+        <source>Longest wait</source>
+        <translation>Nejdelší čekání</translation>
+    </message>
+    <message>
+        <source>Read speed</source>
+        <translation>Rychlost čtení</translation>
+    </message>
+    <message>
+        <source>Write speed</source>
+        <translation>Rychlost zápisu</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Stav</translation>
+    </message>
+    <message>
+        <source>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</source>
+        <translation>Rychlosti jsou průměry za posledních 5 sekund. Úlohy přes více disků se zobrazují u každého z nich a do součtu se započítávají jen jednou.</translation>
+    </message>
+    <message>
+        <source>Peers and latency</source>
+        <translation>Protějšky a latence</translation>
+    </message>
+    <message>
+        <source>Peers waiting for writes:</source>
+        <translation>Protějšky čekající na zápis:</translation>
+    </message>
+    <message>
+        <source>Peers waiting for reads:</source>
+        <translation>Protějšky čekající na čtení:</translation>
+    </message>
+    <message>
+        <source>Average wait (last 5 seconds):</source>
+        <translation>Průměrné čekání (posledních 5 s):</translation>
+    </message>
+    <message>
+        <source>Peer request latency:</source>
+        <translation>Latence požadavků protějšků:</translation>
+    </message>
+    <message>
+        <source>Disk statistics are unavailable.</source>
+        <translation>Statistiky disků nejsou dostupné.</translation>
+    </message>
+</context>
+<context>
     <name>StatsDialog</name>
+    <message>
+        <source>Overview</source>
+        <translation>Přehled</translation>
+    </message>
     <message>
         <source>Statistics</source>
         <translation>Statistika</translation>

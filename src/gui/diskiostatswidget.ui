@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DiskIOStatsWidget</class>
+ <widget class="QWidget" name="DiskIOStatsWidget">
+  <layout class="QVBoxLayout" name="layout" stretch="0,1,0,0">
+   <item>
+    <widget class="QGroupBox" name="pool">
+     <property name="title"><string>Disk I/O</string></property>
+     <layout class="QGridLayout" name="poolLayout" columnstretch="0,1,0,1">
+      <item row="0" column="0">
+       <widget class="QLabel" name="ioThreadsLabel">
+        <property name="text"><string>I/O threads:</string></property>
+       </widget>
+      </item>
+      <item row="0" column="1" alignment="Qt::AlignmentFlag::AlignRight">
+       <widget class="QLabel" name="ioThreads"/>
+      </item>
+      <item row="0" column="2">
+       <widget class="QLabel" name="hashThreadsLabel">
+        <property name="text"><string>Hashing threads:</string></property>
+       </widget>
+      </item>
+      <item row="0" column="3" alignment="Qt::AlignmentFlag::AlignRight">
+       <widget class="QLabel" name="hashThreads"/>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="queuedJobsLabel">
+        <property name="text"><string>Queued I/O jobs:</string></property>
+       </widget>
+      </item>
+      <item row="1" column="1" alignment="Qt::AlignmentFlag::AlignRight">
+       <widget class="QLabel" name="queuedJobs"/>
+      </item>
+      <item row="1" column="2">
+       <widget class="QLabel" name="pendingBytesLabel">
+        <property name="text"><string>Total pending writes:</string></property>
+       </widget>
+      </item>
+      <item row="1" column="3" alignment="Qt::AlignmentFlag::AlignRight">
+       <widget class="QLabel" name="pendingBytes"/>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="queues">
+     <property name="title"><string>Disk queues</string></property>
+     <layout class="QVBoxLayout" name="queueLayout">
+      <item>
+       <widget class="QTreeWidget" name="devices">
+        <property name="rootIsDecorated"><bool>false</bool></property>
+        <property name="itemsExpandable"><bool>false</bool></property>
+        <property name="allColumnsShowFocus"><bool>true</bool></property>
+        <property name="selectionMode"><enum>QAbstractItemView::SelectionMode::SingleSelection</enum></property>
+        <property name="selectionBehavior"><enum>QAbstractItemView::SelectionBehavior::SelectRows</enum></property>
+        <property name="uniformRowHeights"><bool>true</bool></property>
+        <column>
+         <property name="text"><string>Disk</string></property>
+        </column>
+        <column>
+         <property name="text"><string>Running</string></property>
+        </column>
+        <column>
+         <property name="text"><string>Queued</string></property>
+        </column>
+        <column>
+         <property name="text"><string>Longest wait</string></property>
+        </column>
+        <column>
+         <property name="text"><string>Pending writes</string></property>
+        </column>
+        <column>
+         <property name="text"><string>Read speed</string></property>
+        </column>
+        <column>
+         <property name="text"><string>Write speed</string></property>
+        </column>
+        <column>
+         <property name="text"><string>Status</string></property>
+        </column>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="queueNote">
+        <property name="text"><string>Rates are averaged over the last 5 seconds. Jobs spanning disks appear on each disk but count only once in the totals.</string></property>
+        <property name="wordWrap"><bool>true</bool></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="details">
+     <property name="title"><string>Job details</string></property>
+     <layout class="QGridLayout" name="detailsLayout" columnstretch="1,1,1">
+      <item row="0" column="0">
+       <widget class="QLabel" name="running">
+        <property name="textFormat"><enum>Qt::TextFormat::PlainText</enum></property>
+        <property name="wordWrap"><bool>true</bool></property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLabel" name="queued">
+        <property name="textFormat"><enum>Qt::TextFormat::PlainText</enum></property>
+        <property name="wordWrap"><bool>true</bool></property>
+       </widget>
+      </item>
+      <item row="0" column="2">
+       <widget class="QLabel" name="oldest">
+        <property name="textFormat"><enum>Qt::TextFormat::PlainText</enum></property>
+        <property name="wordWrap"><bool>true</bool></property>
+       </widget>
+      </item>
+      <item row="1" column="0" colspan="3">
+       <widget class="QLabel" name="limits">
+        <property name="textFormat"><enum>Qt::TextFormat::PlainText</enum></property>
+        <property name="wordWrap"><bool>true</bool></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="latency">
+     <property name="title"><string>Peers and latency</string></property>
+     <layout class="QGridLayout" name="latencyLayout" columnstretch="0,1,0,1">
+      <item row="0" column="0">
+       <widget class="QLabel" name="writePeersLabel">
+        <property name="text"><string>Peers waiting for writes:</string></property>
+       </widget>
+      </item>
+      <item row="0" column="1" alignment="Qt::AlignmentFlag::AlignRight">
+       <widget class="QLabel" name="writePeers"/>
+      </item>
+      <item row="0" column="2">
+       <widget class="QLabel" name="readPeersLabel">
+        <property name="text"><string>Peers waiting for reads:</string></property>
+       </widget>
+      </item>
+      <item row="0" column="3" alignment="Qt::AlignmentFlag::AlignRight">
+       <widget class="QLabel" name="readPeers"/>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="queueTimeLabel">
+        <property name="text"><string>Average wait (last 5 seconds):</string></property>
+       </widget>
+      </item>
+      <item row="1" column="1" alignment="Qt::AlignmentFlag::AlignRight">
+       <widget class="QLabel" name="queueTime"/>
+      </item>
+      <item row="1" column="2">
+       <widget class="QLabel" name="peerLatencyLabel">
+        <property name="text"><string>Peer request latency:</string></property>
+       </widget>
+      </item>
+      <item row="1" column="3" alignment="Qt::AlignmentFlag::AlignRight">
+       <widget class="QLabel" name="peerLatency"/>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

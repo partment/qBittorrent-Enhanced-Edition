@@ -28,7 +28,7 @@
 
 #include "statsdialog.h"
 
-#include <algorithm>
+#include <QTabWidget>
 
 #include "base/bittorrent/cachestatus.h"
 #include "base/bittorrent/session.h"
@@ -37,6 +37,7 @@
 #include "base/global.h"
 #include "base/utils/misc.h"
 #include "base/utils/string.h"
+#include "diskiostatswidget.h"
 #include "ui_statsdialog.h"
 #include "utils.h"
 
@@ -58,10 +59,9 @@ StatsDialog::StatsDialog(QWidget *parent)
 
     connect(BitTorrent::Session::instance(), &BitTorrent::Session::statsUpdated
             , this, &StatsDialog::update);
-    update();
-
     if (const QSize dialogSize = m_storeDialogSize; dialogSize.isValid())
         resize(dialogSize);
+    update();
 }
 
 StatsDialog::~StatsDialog()
@@ -74,6 +74,27 @@ void StatsDialog::update()
 {
     const BitTorrent::SessionStatus &ss = BitTorrent::Session::instance()->status();
     const BitTorrent::CacheStatus &cs = BitTorrent::Session::instance()->cacheStatus();
+
+    const bool hasDiskStats = !cs.diskIO.backend.isEmpty();
+    if (hasDiskStats && !m_tabs)
+    {
+        m_tabs = new QTabWidget(this);
+        m_tabs->setTabBarAutoHide(true);
+        m_ui->verticalLayout->removeWidget(m_ui->scrollArea);
+        m_ui->verticalLayout->insertWidget(0, m_tabs);
+        m_tabs->addTab(m_ui->scrollArea, tr("Overview"));
+        m_diskStats = new DiskIOStatsWidget(m_tabs);
+        m_tabs->addTab(m_diskStats, tr("Performance statistics"));
+        m_tabs->setCurrentWidget(m_diskStats);
+        resize(size().expandedTo(QSize(895, 548)));
+    }
+    if (m_tabs)
+    {
+        m_ui->groupPerf->setVisible(!hasDiskStats);
+        m_tabs->setTabVisible(1, hasDiskStats);
+        if (hasDiskStats)
+            m_diskStats->refresh(cs.diskIO, ss, cs.requestLatency);
+    }
 
     // All-time DL/UL
     const qint64 atd = ss.allTimeDownload;
